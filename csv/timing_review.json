@@ -1,0 +1,10 @@
+{
+ "validate": 22.23,
+ "data": 37.73,
+ "main": 3326.39,
+ "ablation": 3956.35,
+ "zeroday": 3992.07,
+ "real": 46.6,
+ "report": 7.6,
+ "total": 11390.46
+}

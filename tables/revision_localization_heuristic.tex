@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\caption{Localization coverage and accuracy, including uncovered endpoints.}
+\label{tab:revision_localization_heuristic}
+\begin{tabular}{llllll}
+\toprule
+split & loc\_hit1 & loc\_ap & loc\_n & loc\_coverage & loc\_hit1\_all \\
+\midrule
+test & 0.842 & 0.822 & 1622 & 0.870 & 0.732 \\
+ood\_attack & 0.799 & 0.740 & 695 & 0.972 & 0.776 \\
+ood\_network & 0.834 & 0.845 & 694 & 0.960 & 0.801 \\
+ood\_combined & 0.742 & 0.727 & 739 & 0.979 & 0.726 \\
+ood\_stealth & 0.721 & 0.671 & 495 & 0.832 & 0.600 \\
+ood\_profile & 0.913 & 0.854 & 621 & 0.870 & 0.794 \\
+ood\_tail & 0.801 & 0.795 & 644 & 0.913 & 0.732 \\
+cov8 & 0.770 & 0.793 & 1389 & 0.745 & 0.573 \\
+cov4 & 0.743 & 0.807 & 1208 & 0.648 & 0.481 \\
+test\_normal &  &  & 0 &  &  \\
+\bottomrule
+\end{tabular}
+\end{table}

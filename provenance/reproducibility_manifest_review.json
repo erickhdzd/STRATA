@@ -1,0 +1,482 @@
+{
+ "profile": "review",
+ "environment": {
+  "python": "3.15.2",
+  "system": "Linux",
+  "release": "7.3.4+deb14-amd64",
+  "machine": "x86_64",
+  "implementation": "CPython",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "pandas": "3.1.1",
+  "sklearn": "1.9.1",
+  "matplotlib": "3.11.2",
+  "torch": "2.15.0+cu132",
+  "cuda": "13.2",
+  "gpu": "NVIDIA GeForce RTX 4060 Ti",
+  "mps": false
+ },
+ "code": {
+  "config.py": "0b2b8006973ad4045d47ad82d46ea6e8a14622c59f78d67f7f0a41f7f9f0f7f1",
+  "simulator.py": "232587139b81934c9f76623629d2bcb55bd58c3c432ea7414261284ad0688879",
+  "data.py": "d266b07b09e9c3f560452ff0b3c7da841d180aa8aa2bab849110ff00ef97c119",
+  "models.py": "d66197ddda0a8d90ec1dd0ec9c6001747ba640f2575f4c6de402c36b28e6a34c",
+  "neural.py": "39dfe9c618c6e518438e151f1810ead989c67c0356dd4130db8da7c21c54534a",
+  "engine.py": "df62c568a7b01fa108ca844c45b872808241e7ff84c2632508095f31ad79cdd0",
+  "rag.py": "fe8b47db5176940ed0ad7f3f2714a81e8bf24b00e30ce6ae288ed34e319a6a3a",
+  "realdata.py": "55b7f6c7a92a3f38969e6d2755cfbbcacd4ef9a3fd78427a6c2050531b0a3112",
+  "report.py": "8d5c0f0308b55011c0047b157801fa47cd47f27d2a132901075f32e5e43c8d6a",
+  "main.py": "726f02ddd6b7601c746b0ae9edf1e9e612f4207e921782d4dece973918b6ccd9",
+  "knowledge_base.json": "c7fcdbf85f9e3f56045c68a9ffd095ca2bbb7a8c4d5a0e299983f56d2f9503dc",
+  "reproduce.py": "bd1f86f71ed2b3a91091d3cc58de6d87c7193f393991cc114dc5756051853e34",
+  "empirical_data_reference.json": "c4742e54d6a567e0eb9595898e67630bcbd079053a02eed6d607ce566a22cb49",
+  "ruff.toml": "fbcf87375ddc19150641be56f3a333c659d135088508a257f9c091fbbbeebdfc"
+ },
+ "data": {
+  "review_2844285c01/cov4": {
+   "labels": "86a5b03ddc248542d0484e632abdb1aa3449b9cee9fb99c7da3a4f1ef5768361",
+   "telemetry": "0a8fc1d6b4947a4fac9626f8b9e97d41c9a6cfba969730f3641ec53300bc8d59",
+   "simulations": 352
+  },
+  "review_2844285c01/cov8": {
+   "labels": "f07cfc9c92bcd402161426b5a9e70e3df9dcc82cf66d495a14f9aeef36bb0fc8",
+   "telemetry": "e109d50ea007fa0d5272f751af73bc66f8b8f99d2ee6f94cc822754fa0468bfd",
+   "simulations": 352
+  },
+  "review_2844285c01/ood_attack": {
+   "labels": "e0f07c146e2c6454cc5cde55bc0d2c3a3e89ec3e20f023503564d879cd76d7f0",
+   "telemetry": "6aa3967d29ab0ba3d111476bf33e9f096a85d33cbd2ecda61606f91fb00e5ec6",
+   "simulations": 132
+  },
+  "review_2844285c01/ood_combined": {
+   "labels": "cfefb405d6fb45f5c7a84ac48d056b3f890baed408fb24bae970be382cacb4cb",
+   "telemetry": "1f0161526e8e16048d5ba933d87e8f499808dc7c35ebfa11331e934f00c9a948",
+   "simulations": 132
+  },
+  "review_2844285c01/ood_network": {
+   "labels": "78d9abfa34842102196c24a7ab78c29d95cca2455664ec45dde202608989ad1b",
+   "telemetry": "9292691abc957c5bf741acac2dbcc5ec19d88835bc36f71f0683f3190b90f6d6",
+   "simulations": 132
+  },
+  "review_2844285c01/ood_profile": {
+   "labels": "4c9ad5de3a8a15a3b179261b9db0383325bad6272f6c1d42a19594f348b3ccd6",
+   "telemetry": "74d8f97c978541f42f700a70122a1c8cd0e88e1da0bbf6bb833a99a8f5680a54",
+   "simulations": 132
+  },
+  "review_2844285c01/ood_stealth": {
+   "labels": "09f847ffa667d81669fc23407e9743b16c9ccbb06b21a9880732be3c3dad0778",
+   "telemetry": "6e750f8574a235675aa71b7ea711a7004762dccf30b19adac34a551ef38b465b",
+   "simulations": 132
+  },
+  "review_2844285c01/ood_tail": {
+   "labels": "23950cb645fc4feaacea490eb87869b6b643dd95a23e8f3a3ca7343838b55007",
+   "telemetry": "ef63ebe93bc1ac0d908fa6b87c7385ccfccfa3e0e9b05c2f7c67838f6359e4b2",
+   "simulations": 132
+  },
+  "review_2844285c01/test": {
+   "labels": "975cf911af379abb4c875f3232e7c09cd8989b539917550d8280bbd24f4a0c66",
+   "telemetry": "956e7b3ca71ca662a12049be7ec72a7536a49ee82f86f3d47695b0601548f351",
+   "simulations": 352
+  },
+  "review_2844285c01/test_normal": {
+   "labels": "c7c400bc43cefb787a0814722d33879cfdc2e3e881392fc1ed3a412f2018b957",
+   "telemetry": "54d3e3efe2b7c466fdf68754f383d336e05b08cca45aab45aa4fd5802d981773",
+   "simulations": 300
+  },
+  "review_2844285c01/train": {
+   "labels": "2f8329151f70eb77319388fb9c08c9489448779281d8ad56b12cd544c8e9c06e",
+   "telemetry": "3e5f4285b3cbc531b8ab8d796298ec49f1ea448414c743d68a53efc87e9c178d",
+   "simulations": 704
+  },
+  "review_2844285c01/val": {
+   "labels": "ce220e30c39dfe8a25f2f241170c7ec36c6e95ea751da4ccf5cac871c9787e6e",
+   "telemetry": "5c1b6f70dbad37c6f59d64985c08532017a167cd8298a361eaefd722bcb6bf54",
+   "simulations": 176
+  }
+ },
+ "results": {
+  "main|early|CNN-LSTM": {
+   "macro_f1": 0.718428,
+   "sd": 0.008814,
+   "seeds": 15,
+   "deterministic": false
+  },
+  "main|early|CNN1D": {
+   "macro_f1": 0.727004,
+   "sd": 0.004215,
+   "seeds": 15,
+   "deterministic": false
+  },
+  "main|early|GCN-GRU": {
+   "macro_f1": 0.739622,
+   "sd": 0.005227,
+   "seeds": 15,
+   "deterministic": false
+  },
+  "main|early|GRU": {
+   "macro_f1": 0.732298,
+   "sd": 0.005286,
+   "seeds": 15,
+   "deterministic": false
+  },
+  "main|early|HGB": {
+   "macro_f1": 0.681987,
+   "sd": 0.0,
+   "seeds": 15,
+   "deterministic": true
+  },
+  "main|early|HGB-win": {
+   "macro_f1": 0.754743,
+   "sd": 0.0,
+   "seeds": 15,
+   "deterministic": true
+  },
+  "main|early|LR": {
+   "macro_f1": 0.572647,
+   "sd": 0.0,
+   "seeds": 15,
+   "deterministic": true
+  },
+  "main|early|LSTM": {
+   "macro_f1": 0.713703,
+   "sd": 0.009507,
+   "seeds": 15,
+   "deterministic": false
+  },
+  "main|early|MLP": {
+   "macro_f1": 0.664857,
+   "sd": 0.002372,
+   "seeds": 15,
+   "deterministic": false
+  },
+  "main|early|RF": {
+   "macro_f1": 0.681442,
+   "sd": 0.001045,
+   "seeds": 15,
+   "deterministic": false
+  },
+  "main|early|STRATA": {
+   "macro_f1": 0.759237,
+   "sd": 0.006636,
+   "seeds": 15,
+   "deterministic": false
+  },
+  "main|early|STRATA+R": {
+   "macro_f1": 0.764558,
+   "sd": 0.004888,
+   "seeds": 15,
+   "deterministic": false
+  },
+  "main|early|Transformer": {
+   "macro_f1": 0.738483,
+   "sd": 0.005378,
+   "seeds": 15,
+   "deterministic": false
+  },
+  "main|general|CNN-LSTM": {
+   "macro_f1": 0.721784,
+   "sd": 0.009862,
+   "seeds": 15,
+   "deterministic": false
+  },
+  "main|general|CNN1D": {
+   "macro_f1": 0.732018,
+   "sd": 0.003392,
+   "seeds": 15,
+   "deterministic": false
+  },
+  "main|general|GCN-GRU": {
+   "macro_f1": 0.746645,
+   "sd": 0.005968,
+   "seeds": 15,
+   "deterministic": false
+  },
+  "main|general|GRU": {
+   "macro_f1": 0.73807,
+   "sd": 0.006989,
+   "seeds": 15,
+   "deterministic": false
+  },
+  "main|general|HGB": {
+   "macro_f1": 0.690238,
+   "sd": 0.0,
+   "seeds": 15,
+   "deterministic": true
+  },
+  "main|general|HGB-win": {
+   "macro_f1": 0.758138,
+   "sd": 0.0,
+   "seeds": 15,
+   "deterministic": true
+  },
+  "main|general|LR": {
+   "macro_f1": 0.578594,
+   "sd": 0.0,
+   "seeds": 15,
+   "deterministic": true
+  },
+  "main|general|LSTM": {
+   "macro_f1": 0.719995,
+   "sd": 0.010725,
+   "seeds": 15,
+   "deterministic": false
+  },
+  "main|general|MLP": {
+   "macro_f1": 0.669317,
+   "sd": 0.002866,
+   "seeds": 15,
+   "deterministic": false
+  },
+  "main|general|RF": {
+   "macro_f1": 0.685775,
+   "sd": 0.001593,
+   "seeds": 15,
+   "deterministic": false
+  },
+  "main|general|STRATA": {
+   "macro_f1": 0.762082,
+   "sd": 0.003972,
+   "seeds": 15,
+   "deterministic": false
+  },
+  "main|general|STRATA+R": {
+   "macro_f1": 0.767872,
+   "sd": 0.003584,
+   "seeds": 15,
+   "deterministic": false
+  },
+  "main|general|Transformer": {
+   "macro_f1": 0.743792,
+   "sd": 0.004043,
+   "seeds": 15,
+   "deterministic": false
+  },
+  "ablation|early|w/o SupCon": {
+   "macro_f1": 0.761685,
+   "sd": 0.006358,
+   "seeds": 15,
+   "deterministic": false
+  },
+  "ablation|early|w/o adjacency": {
+   "macro_f1": 0.764753,
+   "sd": 0.00511,
+   "seeds": 15,
+   "deterministic": false
+  },
+  "ablation|early|w/o graph": {
+   "macro_f1": 0.754802,
+   "sd": 0.003838,
+   "seeds": 15,
+   "deterministic": false
+  },
+  "ablation|early|w/o node head": {
+   "macro_f1": 0.762241,
+   "sd": 0.004849,
+   "seeds": 15,
+   "deterministic": false
+  },
+  "ablation|early|w/o view gate": {
+   "macro_f1": 0.760702,
+   "sd": 0.005878,
+   "seeds": 15,
+   "deterministic": false
+  }
+ },
+ "real_data": {
+  "files": {
+   "btc_arrivals.csv": {
+    "sha256": "e6483bf55867c363e0ed2bb838ab29b293413e860d45f7951f31e6436a07e4ee",
+    "bytes": 53978362
+   },
+   "btc_arrivals.json": {
+    "sha256": "aa445227333eb01e1edab888fcc6d3580e6235105fbbcc0acf832bb92ba1eca6",
+    "bytes": 385
+   },
+   "calibration/btc_block_arrivals.csv": {
+    "sha256": "74d449642bb78201af9497f63cbe6c2000a9a0479e88acc695ebf440f6ca19ea",
+    "bytes": 60010704
+   },
+   "calibration/btc_stale_blocks.csv": {
+    "sha256": "deec532a12746d28814f6398186057c76409a612559d24cebf5a6938880bc9ce",
+    "bytes": 352211
+   },
+   "xmr_qubic2025.csv": {
+    "sha256": "7b9fa4ad6127e437291fcb2ed34297e864b5155f9b32ad8bc146fc0b965772c6",
+    "bytes": 5370090
+   },
+   "xmr_qubic2025.json": {
+    "sha256": "32b5e679eddeeb84b757b11c477717eabd63f113c17a0ef688cacfe1cca2010d",
+    "bytes": 1474
+   }
+  },
+  "sources": {
+   "block-arrival-times": {
+    "commit": "1bb1c1b750dcc4633a54f01cbaaed8d789c3f4c0",
+    "files": 33,
+    "bytes": 233912765
+   },
+   "qubic": {
+    "commit": "33c7473e98f593273a0e5dba6086f26f9283bc6b",
+    "files": 53,
+    "bytes": 41426091
+   },
+   "stale-blocks": {
+    "commit": "2b71614e7c85129aee7f6acfc767985226b53895",
+    "files": 1700,
+    "bytes": 946925034
+   }
+  }
+ },
+ "real_results": {
+  "btc_arrivals.csv|reference|outside incidents": {
+   "detected": true,
+   "delay_blocks": -1,
+   "share_flagged": 5e-05,
+   "detector": "headers + stale blocks, no difficulty, no miner identity"
+  },
+  "xmr_qubic2025.csv|retrospective|selfish-mining interval 1 (dataset authors)": {
+   "detected": true,
+   "delay_blocks": 83,
+   "share_flagged": 0.410609,
+   "detector": "headers + stale blocks, no difficulty, no miner identity"
+  },
+  "xmr_qubic2025.csv|retrospective|selfish-mining interval 2 (dataset authors)": {
+   "detected": true,
+   "delay_blocks": 23,
+   "share_flagged": 0.398496,
+   "detector": "headers + stale blocks, no difficulty, no miner identity"
+  },
+  "xmr_qubic2025.csv|retrospective|selfish-mining interval 3 (dataset authors)": {
+   "detected": true,
+   "delay_blocks": 65,
+   "share_flagged": 0.180428,
+   "detector": "headers + stale blocks, no difficulty, no miner identity"
+  },
+  "xmr_qubic2025.csv|retrospective|selfish-mining interval 4 (dataset authors)": {
+   "detected": true,
+   "delay_blocks": 112,
+   "share_flagged": 0.478346,
+   "detector": "headers + stale blocks, no difficulty, no miner identity"
+  },
+  "xmr_qubic2025.csv|retrospective|selfish-mining interval 5 (dataset authors)": {
+   "detected": true,
+   "delay_blocks": 30,
+   "share_flagged": 0.79703,
+   "detector": "headers + stale blocks, no difficulty, no miner identity"
+  },
+  "xmr_qubic2025.csv|retrospective|selfish-mining interval 6 (dataset authors)": {
+   "detected": true,
+   "delay_blocks": 47,
+   "share_flagged": 0.502597,
+   "detector": "headers + stale blocks, no difficulty, no miner identity"
+  },
+  "xmr_qubic2025.csv|retrospective|selfish-mining interval 7 (dataset authors)": {
+   "detected": true,
+   "delay_blocks": 14,
+   "share_flagged": 0.656693,
+   "detector": "headers + stale blocks, no difficulty, no miner identity"
+  },
+  "xmr_qubic2025.csv|retrospective|selfish-mining interval 8 (dataset authors)": {
+   "detected": true,
+   "delay_blocks": 16,
+   "share_flagged": 0.452355,
+   "detector": "headers + stale blocks, no difficulty, no miner identity"
+  },
+  "xmr_qubic2025.csv|retrospective|selfish-mining interval 9 (dataset authors)": {
+   "detected": true,
+   "delay_blocks": 41,
+   "share_flagged": 0.57767,
+   "detector": "headers + stale blocks, no difficulty, no miner identity"
+  },
+  "xmr_qubic2025.csv|retrospective|selfish-mining interval 10 (dataset authors)": {
+   "detected": true,
+   "delay_blocks": 66,
+   "share_flagged": 0.5,
+   "detector": "headers + stale blocks, no difficulty, no miner identity"
+  },
+  "xmr_qubic2025.csv|retrospective|outside incidents": {
+   "detected": true,
+   "delay_blocks": -1,
+   "share_flagged": 0.003582,
+   "detector": "headers + stale blocks, no difficulty, no miner identity"
+  },
+  "xmr_qubic2025.csv|retrospective|suspect pool >= 25% of last 24 blocks": {
+   "detected": true,
+   "delay_blocks": -1,
+   "share_flagged": 0.176756,
+   "detector": "headers + stale blocks, no difficulty, no miner identity"
+  },
+  "xmr_qubic2025.csv|retrospective|suspect pool < 10% of last 24 blocks": {
+   "detected": true,
+   "delay_blocks": -1,
+   "share_flagged": 0.063823,
+   "detector": "headers + stale blocks, no difficulty, no miner identity"
+  },
+  "xmr_qubic2025.csv|timestamp_only|selfish-mining interval 1 (dataset authors)": {
+   "detected": true,
+   "delay_blocks": 101,
+   "share_flagged": 0.060904,
+   "detector": "headers, no difficulty, no miner identity"
+  },
+  "xmr_qubic2025.csv|timestamp_only|selfish-mining interval 2 (dataset authors)": {
+   "detected": false,
+   "delay_blocks": -1,
+   "share_flagged": 0.0,
+   "detector": "headers, no difficulty, no miner identity"
+  },
+  "xmr_qubic2025.csv|timestamp_only|selfish-mining interval 3 (dataset authors)": {
+   "detected": false,
+   "delay_blocks": -1,
+   "share_flagged": 0.0,
+   "detector": "headers, no difficulty, no miner identity"
+  },
+  "xmr_qubic2025.csv|timestamp_only|selfish-mining interval 4 (dataset authors)": {
+   "detected": false,
+   "delay_blocks": -1,
+   "share_flagged": 0.0,
+   "detector": "headers, no difficulty, no miner identity"
+  },
+  "xmr_qubic2025.csv|timestamp_only|selfish-mining interval 5 (dataset authors)": {
+   "detected": false,
+   "delay_blocks": -1,
+   "share_flagged": 0.0,
+   "detector": "headers, no difficulty, no miner identity"
+  },
+  "xmr_qubic2025.csv|timestamp_only|selfish-mining interval 6 (dataset authors)": {
+   "detected": false,
+   "delay_blocks": -1,
+   "share_flagged": 0.0,
+   "detector": "headers, no difficulty, no miner identity"
+  },
+  "xmr_qubic2025.csv|timestamp_only|selfish-mining interval 7 (dataset authors)": {
+   "detected": false,
+   "delay_blocks": -1,
+   "share_flagged": 0.0,
+   "detector": "headers, no difficulty, no miner identity"
+  },
+  "xmr_qubic2025.csv|timestamp_only|selfish-mining interval 8 (dataset authors)": {
+   "detected": true,
+   "delay_blocks": 137,
+   "share_flagged": 0.004038,
+   "detector": "headers, no difficulty, no miner identity"
+  },
+  "xmr_qubic2025.csv|timestamp_only|selfish-mining interval 9 (dataset authors)": {
+   "detected": false,
+   "delay_blocks": -1,
+   "share_flagged": 0.0,
+   "detector": "headers, no difficulty, no miner identity"
+  },
+  "xmr_qubic2025.csv|timestamp_only|selfish-mining interval 10 (dataset authors)": {
+   "detected": false,
+   "delay_blocks": -1,
+   "share_flagged": 0.0,
+   "detector": "headers, no difficulty, no miner identity"
+  },
+  "xmr_qubic2025.csv|timestamp_only|outside incidents": {
+   "detected": true,
+   "delay_blocks": -1,
+   "share_flagged": 0.003951,
+   "detector": "headers, no difficulty, no miner identity"
+  }
+ }
+}

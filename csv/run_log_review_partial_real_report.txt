@@ -1,0 +1,18 @@
+[      1s] profile=review seeds=15 python=3.15.2 torch=2.15.0+cu132 device=cuda
+[      4s] dataset ready: 3028 simulations, endpoints {'train': 45120, 'val': 11280, 'test': 22560, 'ood_attack': 8460, 'ood_network': 8460, 'ood_combined': 8460, 'ood_stealth': 8460, 'ood_profile': 8460, 'ood_tail': 8460, 'cov8': 22560, 'cov4': 22560, 'test_normal': 19500}
+[     10s] [real] imported block-arrival-times -> data_real/btc_arrivals.csv
+[     10s] [real] imported qubic -> data_real/xmr_qubic2025.csv
+[     10s] [real] imported stale-blocks -> data_real/calibration/btc_stale_blocks.csv
+[     12s] [real] detector 'headers': simulated test ROC-AUC 0.918, recall 0.74 at FPR 0.008
+[     14s] [real] detector 'headers, no difficulty': simulated test ROC-AUC 0.915, recall 0.74 at FPR 0.009
+[     99s] [real] detector 'headers + arrival times': simulated test ROC-AUC 0.959, recall 0.80 at FPR 0.008
+[    201s] [real] detector 'headers + stale blocks': simulated test ROC-AUC 0.964, recall 0.82 at FPR 0.009
+[    302s] [real] detector 'headers + stale blocks, no miner identity': simulated test ROC-AUC 0.954, recall 0.81 at FPR 0.015
+[    381s] [real] detector 'headers, no difficulty, no miner identity': simulated test ROC-AUC 0.817, recall 0.60 at FPR 0.011
+[    382s] [real] simulated example simulated_example_majority.csv: 335 blocks, 58 flagged, detector 'headers'
+[    496s] [real] detector 'headers + stale blocks, no difficulty, no miner identity': simulated test ROC-AUC 0.953, recall 0.80 at FPR 0.011
+[    526s] [real] REAL btc_arrivals.csv: 560304 blocks, 28 flagged, detector 'headers + stale blocks, no difficulty, no miner identity'
+[    532s] [real] REAL xmr_qubic2025.csv: 55938 blocks, 6251 flagged, detector 'headers + stale blocks, no difficulty, no miner identity'
+[    536s] [real] calibration: 5 quantities compared with the simulator
+[    551s] [report] 15 figures in figures/, 25 tables in tables/
+[    551s] done in 551s. Outputs: figures/, tables/, csv/

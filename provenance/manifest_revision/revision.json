@@ -1,0 +1,6 @@
+{
+  "file": "report.py",
+  "before": "9e2ab53c1754ae4c21a5c4f104f82b0ee2dd4a36cd9f766fbeef2be0fd141101",
+  "after": "8d5c0f0308b55011c0047b157801fa47cd47f27d2a132901075f32e5e43c8d6a",
+  "reason": "Type-safe report iteration; no scientific metric modified."
+}

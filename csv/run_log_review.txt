@@ -1,0 +1,446 @@
+[      1s] profile=review seeds=15 python=3.15.2 torch=2.15.0+cu132 device=cuda
+[     23s] simulator validation written
+[     23s] [data] simulating 3028 scenarios for splits ['train', 'val', 'test', 'ood_attack', 'ood_network', 'ood_combined', 'ood_stealth', 'ood_profile', 'ood_tail', 'cov8', 'cov4', 'test_normal'] with 8 process(es)
+[     25s] [data]   200/3028 (2s)
+[     27s] [data]   400/3028 (4s)
+[     29s] [data]   600/3028 (6s)
+[     31s] [data]   800/3028 (8s)
+[     32s] [data]   1000/3028 (9s)
+[     34s] [data]   1200/3028 (11s)
+[     36s] [data]   1400/3028 (13s)
+[     38s] [data]   1600/3028 (15s)
+[     40s] [data]   1800/3028 (17s)
+[     42s] [data]   2000/3028 (19s)
+[     44s] [data]   2200/3028 (21s)
+[     46s] [data]   2400/3028 (22s)
+[     47s] [data]   2600/3028 (24s)
+[     49s] [data]   2800/3028 (26s)
+[     51s] [data]   3000/3028 (27s)
+[     58s] [data] simulation finished in 35s; cached in review_2844285c01
+[     61s] dataset ready: 3028 simulations, endpoints {'train': 45120, 'val': 11280, 'test': 22560, 'ood_attack': 8460, 'ood_network': 8460, 'ood_combined': 8460, 'ood_stealth': 8460, 'ood_profile': 8460, 'ood_tail': 8460, 'cov8': 22560, 'cov4': 22560, 'test_normal': 19500}
+[     79s] [main] general LR           done
+[    111s] [main] general RF           done
+[    125s] [main] general HGB          done
+[    159s] [main] general HGB-win      done
+[    161s] [main] general MLP            seed    11  val F1 0.668  12 epochs  2s
+[    163s] [main] general MLP            seed    23  val F1 0.677  12 epochs  1s
+[    164s] [main] general MLP            seed    42  val F1 0.673  12 epochs  1s
+[    165s] [main] general MLP            seed    77  val F1 0.677  12 epochs  1s
+[    167s] [main] general MLP            seed   101  val F1 0.678  12 epochs  1s
+[    168s] [main] general MLP            seed   123  val F1 0.676  11 epochs  1s
+[    170s] [main] general MLP            seed   256  val F1 0.670  12 epochs  1s
+[    171s] [main] general MLP            seed   314  val F1 0.679  12 epochs  2s
+[    173s] [main] general MLP            seed   512  val F1 0.672  10 epochs  1s
+[    174s] [main] general MLP            seed   777  val F1 0.673  11 epochs  1s
+[    175s] [main] general MLP            seed  1234  val F1 0.679  12 epochs  1s
+[    177s] [main] general MLP            seed  2024  val F1 0.676  12 epochs  1s
+[    178s] [main] general MLP            seed  2025  val F1 0.674  12 epochs  1s
+[    180s] [main] general MLP            seed  2026  val F1 0.675  12 epochs  1s
+[    181s] [main] general MLP            seed  2027  val F1 0.676  11 epochs  1s
+[    183s] [main] general CNN1D          seed    11  val F1 0.722  12 epochs  2s
+[    185s] [main] general CNN1D          seed    23  val F1 0.729  12 epochs  2s
+[    187s] [main] general CNN1D          seed    42  val F1 0.719  12 epochs  2s
+[    188s] [main] general CNN1D          seed    77  val F1 0.724  11 epochs  2s
+[    190s] [main] general CNN1D          seed   101  val F1 0.722  11 epochs  2s
+[    192s] [main] general CNN1D          seed   123  val F1 0.726  12 epochs  2s
+[    193s] [main] general CNN1D          seed   256  val F1 0.732  12 epochs  2s
+[    195s] [main] general CNN1D          seed   314  val F1 0.721  12 epochs  2s
+[    197s] [main] general CNN1D          seed   512  val F1 0.733  12 epochs  2s
+[    198s] [main] general CNN1D          seed   777  val F1 0.732  11 epochs  2s
+[    200s] [main] general CNN1D          seed  1234  val F1 0.732  12 epochs  2s
+[    202s] [main] general CNN1D          seed  2024  val F1 0.723  11 epochs  2s
+[    204s] [main] general CNN1D          seed  2025  val F1 0.729  11 epochs  2s
+[    205s] [main] general CNN1D          seed  2026  val F1 0.732  12 epochs  2s
+[    207s] [main] general CNN1D          seed  2027  val F1 0.729  11 epochs  2s
+[    215s] [main] general LSTM           seed    11  val F1 0.714  9 epochs  8s
+[    221s] [main] general LSTM           seed    23  val F1 0.716  8 epochs  7s
+[    229s] [main] general LSTM           seed    42  val F1 0.709  8 epochs  7s
+[    236s] [main] general LSTM           seed    77  val F1 0.713  9 epochs  8s
+[    243s] [main] general LSTM           seed   101  val F1 0.721  7 epochs  6s
+[    249s] [main] general LSTM           seed   123  val F1 0.716  7 epochs  6s
+[    258s] [main] general LSTM           seed   256  val F1 0.725  11 epochs  9s
+[    264s] [main] general LSTM           seed   314  val F1 0.694  7 epochs  6s
+[    270s] [main] general LSTM           seed   512  val F1 0.726  7 epochs  6s
+[    278s] [main] general LSTM           seed   777  val F1 0.723  9 epochs  8s
+[    285s] [main] general LSTM           seed  1234  val F1 0.713  8 epochs  7s
+[    292s] [main] general LSTM           seed  2024  val F1 0.707  8 epochs  7s
+[    299s] [main] general LSTM           seed  2025  val F1 0.723  9 epochs  8s
+[    307s] [main] general LSTM           seed  2026  val F1 0.720  8 epochs  7s
+[    316s] [main] general LSTM           seed  2027  val F1 0.713  11 epochs  9s
+[    321s] [main] general GRU            seed    11  val F1 0.734  7 epochs  5s
+[    327s] [main] general GRU            seed    23  val F1 0.739  9 epochs  6s
+[    333s] [main] general GRU            seed    42  val F1 0.737  9 epochs  6s
+[    340s] [main] general GRU            seed    77  val F1 0.734  10 epochs  7s
+[    345s] [main] general GRU            seed   101  val F1 0.738  7 epochs  5s
+[    351s] [main] general GRU            seed   123  val F1 0.738  8 epochs  6s
+[    357s] [main] general GRU            seed   256  val F1 0.736  9 epochs  6s
+[    364s] [main] general GRU            seed   314  val F1 0.727  11 epochs  7s
+[    369s] [main] general GRU            seed   512  val F1 0.740  7 epochs  5s
+[    375s] [main] general GRU            seed   777  val F1 0.731  8 epochs  6s
+[    382s] [main] general GRU            seed  1234  val F1 0.742  10 epochs  7s
+[    387s] [main] general GRU            seed  2024  val F1 0.738  7 epochs  5s
+[    392s] [main] general GRU            seed  2025  val F1 0.729  7 epochs  5s
+[    398s] [main] general GRU            seed  2026  val F1 0.734  8 epochs  6s
+[    403s] [main] general GRU            seed  2027  val F1 0.744  8 epochs  6s
+[    411s] [main] general CNN-LSTM       seed    11  val F1 0.726  9 epochs  8s
+[    419s] [main] general CNN-LSTM       seed    23  val F1 0.721  9 epochs  8s
+[    425s] [main] general CNN-LSTM       seed    42  val F1 0.699  7 epochs  6s
+[    433s] [main] general CNN-LSTM       seed    77  val F1 0.728  9 epochs  8s
+[    440s] [main] general CNN-LSTM       seed   101  val F1 0.728  8 epochs  7s
+[    448s] [main] general CNN-LSTM       seed   123  val F1 0.714  9 epochs  8s
+[    456s] [main] general CNN-LSTM       seed   256  val F1 0.717  8 epochs  7s
+[    464s] [main] general CNN-LSTM       seed   314  val F1 0.717  10 epochs  9s
+[    473s] [main] general CNN-LSTM       seed   512  val F1 0.721  10 epochs  9s
+[    482s] [main] general CNN-LSTM       seed   777  val F1 0.717  10 epochs  9s
+[    490s] [main] general CNN-LSTM       seed  1234  val F1 0.718  9 epochs  8s
+[    498s] [main] general CNN-LSTM       seed  2024  val F1 0.714  9 epochs  8s
+[    504s] [main] general CNN-LSTM       seed  2025  val F1 0.714  7 epochs  6s
+[    513s] [main] general CNN-LSTM       seed  2026  val F1 0.726  10 epochs  9s
+[    520s] [main] general CNN-LSTM       seed  2027  val F1 0.702  8 epochs  7s
+[    525s] [main] general Transformer    seed    11  val F1 0.733  9 epochs  5s
+[    529s] [main] general Transformer    seed    23  val F1 0.749  9 epochs  5s
+[    534s] [main] general Transformer    seed    42  val F1 0.751  10 epochs  5s
+[    540s] [main] general Transformer    seed    77  val F1 0.739  10 epochs  5s
+[    545s] [main] general Transformer    seed   101  val F1 0.744  11 epochs  6s
+[    550s] [main] general Transformer    seed   123  val F1 0.738  10 epochs  5s
+[    555s] [main] general Transformer    seed   256  val F1 0.747  9 epochs  5s
+[    561s] [main] general Transformer    seed   314  val F1 0.747  11 epochs  6s
+[    566s] [main] general Transformer    seed   512  val F1 0.735  9 epochs  5s
+[    570s] [main] general Transformer    seed   777  val F1 0.746  9 epochs  5s
+[    576s] [main] general Transformer    seed  1234  val F1 0.741  11 epochs  6s
+[    581s] [main] general Transformer    seed  2024  val F1 0.751  9 epochs  5s
+[    587s] [main] general Transformer    seed  2025  val F1 0.740  12 epochs  6s
+[    591s] [main] general Transformer    seed  2026  val F1 0.741  8 epochs  4s
+[    596s] [main] general Transformer    seed  2027  val F1 0.742  9 epochs  5s
+[    604s] [main] general GCN-GRU        seed    11  val F1 0.745  9 epochs  8s
+[    612s] [main] general GCN-GRU        seed    23  val F1 0.734  9 epochs  8s
+[    618s] [main] general GCN-GRU        seed    42  val F1 0.735  7 epochs  6s
+[    627s] [main] general GCN-GRU        seed    77  val F1 0.749  10 epochs  9s
+[    635s] [main] general GCN-GRU        seed   101  val F1 0.741  9 epochs  8s
+[    642s] [main] general GCN-GRU        seed   123  val F1 0.739  8 epochs  7s
+[    649s] [main] general GCN-GRU        seed   256  val F1 0.738  8 epochs  7s
+[    657s] [main] general GCN-GRU        seed   314  val F1 0.742  10 epochs  8s
+[    664s] [main] general GCN-GRU        seed   512  val F1 0.738  7 epochs  6s
+[    672s] [main] general GCN-GRU        seed   777  val F1 0.738  9 epochs  8s
+[    680s] [main] general GCN-GRU        seed  1234  val F1 0.748  9 epochs  8s
+[    688s] [main] general GCN-GRU        seed  2024  val F1 0.750  9 epochs  8s
+[    696s] [main] general GCN-GRU        seed  2025  val F1 0.736  9 epochs  8s
+[    703s] [main] general GCN-GRU        seed  2026  val F1 0.743  8 epochs  7s
+[    710s] [main] general GCN-GRU        seed  2027  val F1 0.739  8 epochs  7s
+[    780s] [main] general STRATA         seed    11  val F1 0.754  10 epochs  70s
+[    844s] [main] general STRATA         seed    23  val F1 0.770  9 epochs  64s
+[    913s] [main] general STRATA         seed    42  val F1 0.763  10 epochs  69s
+[    978s] [main] general STRATA         seed    77  val F1 0.757  9 epochs  65s
+[   1044s] [main] general STRATA         seed   101  val F1 0.766  9 epochs  66s
+[   1121s] [main] general STRATA         seed   123  val F1 0.751  11 epochs  77s
+[   1204s] [main] general STRATA         seed   256  val F1 0.755  12 epochs  83s
+[   1258s] [main] general STRATA         seed   314  val F1 0.762  7 epochs  54s
+[   1324s] [main] general STRATA         seed   512  val F1 0.756  9 epochs  66s
+[   1390s] [main] general STRATA         seed   777  val F1 0.759  9 epochs  66s
+[   1444s] [main] general STRATA         seed  1234  val F1 0.757  7 epochs  54s
+[   1510s] [main] general STRATA         seed  2024  val F1 0.765  9 epochs  66s
+[   1586s] [main] general STRATA         seed  2025  val F1 0.750  11 epochs  76s
+[   1646s] [main] general STRATA         seed  2026  val F1 0.767  8 epochs  60s
+[   1706s] [main] general STRATA         seed  2027  val F1 0.758  8 epochs  60s
+[   1725s] [main] early   LR           done
+[   1757s] [main] early   RF           done
+[   1771s] [main] early   HGB          done
+[   1803s] [main] early   HGB-win      done
+[   1804s] [main] early   MLP            seed    11  val F1 0.673  11 epochs  1s
+[   1805s] [main] early   MLP            seed    23  val F1 0.669  12 epochs  1s
+[   1807s] [main] early   MLP            seed    42  val F1 0.672  11 epochs  1s
+[   1808s] [main] early   MLP            seed    77  val F1 0.670  12 epochs  1s
+[   1810s] [main] early   MLP            seed   101  val F1 0.666  12 epochs  1s
+[   1811s] [main] early   MLP            seed   123  val F1 0.678  12 epochs  2s
+[   1813s] [main] early   MLP            seed   256  val F1 0.673  12 epochs  1s
+[   1814s] [main] early   MLP            seed   314  val F1 0.667  11 epochs  1s
+[   1816s] [main] early   MLP            seed   512  val F1 0.666  12 epochs  1s
+[   1817s] [main] early   MLP            seed   777  val F1 0.667  12 epochs  1s
+[   1818s] [main] early   MLP            seed  1234  val F1 0.670  12 epochs  1s
+[   1820s] [main] early   MLP            seed  2024  val F1 0.670  12 epochs  1s
+[   1821s] [main] early   MLP            seed  2025  val F1 0.665  12 epochs  1s
+[   1823s] [main] early   MLP            seed  2026  val F1 0.668  12 epochs  1s
+[   1824s] [main] early   MLP            seed  2027  val F1 0.671  11 epochs  1s
+[   1826s] [main] early   CNN1D          seed    11  val F1 0.727  12 epochs  2s
+[   1828s] [main] early   CNN1D          seed    23  val F1 0.724  12 epochs  2s
+[   1829s] [main] early   CNN1D          seed    42  val F1 0.729  12 epochs  2s
+[   1831s] [main] early   CNN1D          seed    77  val F1 0.729  12 epochs  2s
+[   1833s] [main] early   CNN1D          seed   101  val F1 0.721  9 epochs  1s
+[   1834s] [main] early   CNN1D          seed   123  val F1 0.718  9 epochs  2s
+[   1836s] [main] early   CNN1D          seed   256  val F1 0.717  11 epochs  2s
+[   1838s] [main] early   CNN1D          seed   314  val F1 0.729  11 epochs  2s
+[   1839s] [main] early   CNN1D          seed   512  val F1 0.741  9 epochs  1s
+[   1841s] [main] early   CNN1D          seed   777  val F1 0.723  11 epochs  2s
+[   1843s] [main] early   CNN1D          seed  1234  val F1 0.715  11 epochs  2s
+[   1844s] [main] early   CNN1D          seed  2024  val F1 0.721  12 epochs  2s
+[   1846s] [main] early   CNN1D          seed  2025  val F1 0.732  11 epochs  2s
+[   1848s] [main] early   CNN1D          seed  2026  val F1 0.718  12 epochs  2s
+[   1849s] [main] early   CNN1D          seed  2027  val F1 0.724  12 epochs  2s
+[   1857s] [main] early   LSTM           seed    11  val F1 0.721  9 epochs  8s
+[   1865s] [main] early   LSTM           seed    23  val F1 0.716  9 epochs  8s
+[   1872s] [main] early   LSTM           seed    42  val F1 0.716  8 epochs  7s
+[   1879s] [main] early   LSTM           seed    77  val F1 0.717  9 epochs  8s
+[   1886s] [main] early   LSTM           seed   101  val F1 0.726  7 epochs  6s
+[   1893s] [main] early   LSTM           seed   123  val F1 0.715  8 epochs  7s
+[   1898s] [main] early   LSTM           seed   256  val F1 0.704  6 epochs  6s
+[   1906s] [main] early   LSTM           seed   314  val F1 0.709  10 epochs  8s
+[   1913s] [main] early   LSTM           seed   512  val F1 0.712  8 epochs  7s
+[   1919s] [main] early   LSTM           seed   777  val F1 0.722  7 epochs  6s
+[   1926s] [main] early   LSTM           seed  1234  val F1 0.704  7 epochs  6s
+[   1934s] [main] early   LSTM           seed  2024  val F1 0.718  9 epochs  8s
+[   1940s] [main] early   LSTM           seed  2025  val F1 0.703  7 epochs  6s
+[   1947s] [main] early   LSTM           seed  2026  val F1 0.706  8 epochs  7s
+[   1953s] [main] early   LSTM           seed  2027  val F1 0.721  7 epochs  6s
+[   1960s] [main] early   GRU            seed    11  val F1 0.736  11 epochs  7s
+[   1965s] [main] early   GRU            seed    23  val F1 0.731  7 epochs  5s
+[   1971s] [main] early   GRU            seed    42  val F1 0.743  9 epochs  6s
+[   1977s] [main] early   GRU            seed    77  val F1 0.740  8 epochs  6s
+[   1983s] [main] early   GRU            seed   101  val F1 0.731  8 epochs  6s
+[   1988s] [main] early   GRU            seed   123  val F1 0.732  7 epochs  5s
+[   1994s] [main] early   GRU            seed   256  val F1 0.731  9 epochs  6s
+[   2000s] [main] early   GRU            seed   314  val F1 0.725  9 epochs  6s
+[   2007s] [main] early   GRU            seed   512  val F1 0.728  10 epochs  7s
+[   2013s] [main] early   GRU            seed   777  val F1 0.736  9 epochs  6s
+[   2019s] [main] early   GRU            seed  1234  val F1 0.737  8 epochs  6s
+[   2024s] [main] early   GRU            seed  2024  val F1 0.734  7 epochs  5s
+[   2030s] [main] early   GRU            seed  2025  val F1 0.723  9 epochs  6s
+[   2035s] [main] early   GRU            seed  2026  val F1 0.734  8 epochs  5s
+[   2041s] [main] early   GRU            seed  2027  val F1 0.733  9 epochs  6s
+[   2049s] [main] early   CNN-LSTM       seed    11  val F1 0.715  9 epochs  8s
+[   2057s] [main] early   CNN-LSTM       seed    23  val F1 0.713  9 epochs  8s
+[   2066s] [main] early   CNN-LSTM       seed    42  val F1 0.717  10 epochs  9s
+[   2074s] [main] early   CNN-LSTM       seed    77  val F1 0.712  9 epochs  8s
+[   2081s] [main] early   CNN-LSTM       seed   101  val F1 0.719  8 epochs  7s
+[   2088s] [main] early   CNN-LSTM       seed   123  val F1 0.721  8 epochs  7s
+[   2096s] [main] early   CNN-LSTM       seed   256  val F1 0.724  9 epochs  8s
+[   2103s] [main] early   CNN-LSTM       seed   314  val F1 0.720  7 epochs  6s
+[   2110s] [main] early   CNN-LSTM       seed   512  val F1 0.716  8 epochs  7s
+[   2118s] [main] early   CNN-LSTM       seed   777  val F1 0.720  10 epochs  9s
+[   2126s] [main] early   CNN-LSTM       seed  1234  val F1 0.726  9 epochs  8s
+[   2133s] [main] early   CNN-LSTM       seed  2024  val F1 0.709  8 epochs  7s
+[   2141s] [main] early   CNN-LSTM       seed  2025  val F1 0.720  8 epochs  7s
+[   2151s] [main] early   CNN-LSTM       seed  2026  val F1 0.712  12 epochs  10s
+[   2160s] [main] early   CNN-LSTM       seed  2027  val F1 0.713  11 epochs  10s
+[   2166s] [main] early   Transformer    seed    11  val F1 0.735  12 epochs  6s
+[   2171s] [main] early   Transformer    seed    23  val F1 0.746  9 epochs  5s
+[   2176s] [main] early   Transformer    seed    42  val F1 0.744  9 epochs  5s
+[   2182s] [main] early   Transformer    seed    77  val F1 0.743  12 epochs  6s
+[   2188s] [main] early   Transformer    seed   101  val F1 0.749  11 epochs  6s
+[   2194s] [main] early   Transformer    seed   123  val F1 0.743  12 epochs  6s
+[   2199s] [main] early   Transformer    seed   256  val F1 0.750  9 epochs  5s
+[   2204s] [main] early   Transformer    seed   314  val F1 0.739  10 epochs  5s
+[   2210s] [main] early   Transformer    seed   512  val F1 0.734  12 epochs  6s
+[   2216s] [main] early   Transformer    seed   777  val F1 0.737  10 epochs  5s
+[   2220s] [main] early   Transformer    seed  1234  val F1 0.734  8 epochs  4s
+[   2226s] [main] early   Transformer    seed  2024  val F1 0.749  12 epochs  6s
+[   2232s] [main] early   Transformer    seed  2025  val F1 0.750  12 epochs  6s
+[   2237s] [main] early   Transformer    seed  2026  val F1 0.744  8 epochs  4s
+[   2242s] [main] early   Transformer    seed  2027  val F1 0.741  10 epochs  5s
+[   2251s] [main] early   GCN-GRU        seed    11  val F1 0.742  11 epochs  9s
+[   2260s] [main] early   GCN-GRU        seed    23  val F1 0.736  11 epochs  9s
+[   2268s] [main] early   GCN-GRU        seed    42  val F1 0.741  10 epochs  8s
+[   2276s] [main] early   GCN-GRU        seed    77  val F1 0.746  9 epochs  8s
+[   2283s] [main] early   GCN-GRU        seed   101  val F1 0.743  8 epochs  7s
+[   2290s] [main] early   GCN-GRU        seed   123  val F1 0.747  9 epochs  8s
+[   2298s] [main] early   GCN-GRU        seed   256  val F1 0.739  9 epochs  8s
+[   2304s] [main] early   GCN-GRU        seed   314  val F1 0.739  7 epochs  6s
+[   2311s] [main] early   GCN-GRU        seed   512  val F1 0.745  7 epochs  6s
+[   2318s] [main] early   GCN-GRU        seed   777  val F1 0.740  9 epochs  7s
+[   2327s] [main] early   GCN-GRU        seed  1234  val F1 0.742  11 epochs  9s
+[   2334s] [main] early   GCN-GRU        seed  2024  val F1 0.752  8 epochs  7s
+[   2343s] [main] early   GCN-GRU        seed  2025  val F1 0.744  11 epochs  9s
+[   2350s] [main] early   GCN-GRU        seed  2026  val F1 0.746  8 epochs  7s
+[   2358s] [main] early   GCN-GRU        seed  2027  val F1 0.749  9 epochs  8s
+[   2428s] [main] early   STRATA         seed    11  val F1 0.766  10 epochs  71s
+[   2499s] [main] early   STRATA         seed    23  val F1 0.771  10 epochs  71s
+[   2570s] [main] early   STRATA         seed    42  val F1 0.761  10 epochs  71s
+[   2652s] [main] early   STRATA         seed    77  val F1 0.767  12 epochs  82s
+[   2712s] [main] early   STRATA         seed   101  val F1 0.763  8 epochs  60s
+[   2771s] [main] early   STRATA         seed   123  val F1 0.759  8 epochs  60s
+[   2836s] [main] early   STRATA         seed   256  val F1 0.760  9 epochs  65s
+[   2907s] [main] early   STRATA         seed   314  val F1 0.766  10 epochs  71s
+[   2961s] [main] early   STRATA         seed   512  val F1 0.758  7 epochs  54s
+[   3021s] [main] early   STRATA         seed   777  val F1 0.762  8 epochs  60s
+[   3098s] [main] early   STRATA         seed  1234  val F1 0.760  11 epochs  77s
+[   3157s] [main] early   STRATA         seed  2024  val F1 0.759  8 epochs  60s
+[   3239s] [main] early   STRATA         seed  2025  val F1 0.760  12 epochs  82s
+[   3310s] [main] early   STRATA         seed  2026  val F1 0.759  10 epochs  71s
+[   3375s] [main] early   STRATA         seed  2027  val F1 0.763  9 epochs  65s
+[   3388s] stage 'main' finished in 3326s
+[   3396s] [ablation] early   w/o graph      seed    11  val F1 0.750  9 epochs  8s
+[   3405s] [ablation] early   w/o graph      seed    23  val F1 0.754  10 epochs  9s
+[   3416s] [ablation] early   w/o graph      seed    42  val F1 0.755  12 epochs  11s
+[   3425s] [ablation] early   w/o graph      seed    77  val F1 0.761  10 epochs  9s
+[   3433s] [ablation] early   w/o graph      seed   101  val F1 0.752  9 epochs  8s
+[   3442s] [ablation] early   w/o graph      seed   123  val F1 0.747  10 epochs  9s
+[   3453s] [ablation] early   w/o graph      seed   256  val F1 0.758  12 epochs  11s
+[   3462s] [ablation] early   w/o graph      seed   314  val F1 0.756  10 epochs  9s
+[   3470s] [ablation] early   w/o graph      seed   512  val F1 0.743  8 epochs  8s
+[   3481s] [ablation] early   w/o graph      seed   777  val F1 0.752  12 epochs  11s
+[   3491s] [ablation] early   w/o graph      seed  1234  val F1 0.761  12 epochs  11s
+[   3502s] [ablation] early   w/o graph      seed  2024  val F1 0.752  12 epochs  10s
+[   3512s] [ablation] early   w/o graph      seed  2025  val F1 0.750  12 epochs  10s
+[   3520s] [ablation] early   w/o graph      seed  2026  val F1 0.757  8 epochs  8s
+[   3528s] [ablation] early   w/o graph      seed  2027  val F1 0.756  9 epochs  8s
+[   3599s] [ablation] early   w/o adjacency  seed    11  val F1 0.766  10 epochs  70s
+[   3667s] [ablation] early   w/o adjacency  seed    23  val F1 0.771  10 epochs  68s
+[   3735s] [ablation] early   w/o adjacency  seed    42  val F1 0.761  10 epochs  68s
+[   3814s] [ablation] early   w/o adjacency  seed    77  val F1 0.767  12 epochs  79s
+[   3871s] [ablation] early   w/o adjacency  seed   101  val F1 0.763  8 epochs  57s
+[   3929s] [ablation] early   w/o adjacency  seed   123  val F1 0.759  8 epochs  57s
+[   3991s] [ablation] early   w/o adjacency  seed   256  val F1 0.761  9 epochs  63s
+[   4060s] [ablation] early   w/o adjacency  seed   314  val F1 0.766  10 epochs  68s
+[   4111s] [ablation] early   w/o adjacency  seed   512  val F1 0.758  7 epochs  52s
+[   4169s] [ablation] early   w/o adjacency  seed   777  val F1 0.763  8 epochs  58s
+[   4245s] [ablation] early   w/o adjacency  seed  1234  val F1 0.760  11 epochs  76s
+[   4304s] [ablation] early   w/o adjacency  seed  2024  val F1 0.760  8 epochs  59s
+[   4385s] [ablation] early   w/o adjacency  seed  2025  val F1 0.760  12 epochs  81s
+[   4444s] [ablation] early   w/o adjacency  seed  2026  val F1 0.759  8 epochs  59s
+[   4509s] [ablation] early   w/o adjacency  seed  2027  val F1 0.763  9 epochs  65s
+[   4567s] [ablation] early   w/o view gate  seed    11  val F1 0.756  8 epochs  58s
+[   4619s] [ablation] early   w/o view gate  seed    23  val F1 0.749  7 epochs  52s
+[   4672s] [ablation] early   w/o view gate  seed    42  val F1 0.761  7 epochs  53s
+[   4729s] [ablation] early   w/o view gate  seed    77  val F1 0.753  8 epochs  57s
+[   4791s] [ablation] early   w/o view gate  seed   101  val F1 0.762  9 epochs  62s
+[   4842s] [ablation] early   w/o view gate  seed   123  val F1 0.739  7 epochs  51s
+[   4893s] [ablation] early   w/o view gate  seed   256  val F1 0.747  7 epochs  51s
+[   4955s] [ablation] early   w/o view gate  seed   314  val F1 0.742  9 epochs  62s
+[   5002s] [ablation] early   w/o view gate  seed   512  val F1 0.734  6 epochs  47s
+[   5064s] [ablation] early   w/o view gate  seed   777  val F1 0.743  9 epochs  62s
+[   5125s] [ablation] early   w/o view gate  seed  1234  val F1 0.753  9 epochs  62s
+[   5182s] [ablation] early   w/o view gate  seed  2024  val F1 0.752  8 epochs  56s
+[   5233s] [ablation] early   w/o view gate  seed  2025  val F1 0.740  7 epochs  51s
+[   5284s] [ablation] early   w/o view gate  seed  2026  val F1 0.754  7 epochs  51s
+[   5330s] [ablation] early   w/o view gate  seed  2027  val F1 0.752  6 epochs  46s
+[   5387s] [ablation] early   w/o SupCon     seed    11  val F1 0.763  8 epochs  57s
+[   5455s] [ablation] early   w/o SupCon     seed    23  val F1 0.767  10 epochs  68s
+[   5523s] [ablation] early   w/o SupCon     seed    42  val F1 0.754  10 epochs  68s
+[   5591s] [ablation] early   w/o SupCon     seed    77  val F1 0.763  10 epochs  68s
+[   5654s] [ablation] early   w/o SupCon     seed   101  val F1 0.767  9 epochs  63s
+[   5717s] [ablation] early   w/o SupCon     seed   123  val F1 0.758  9 epochs  63s
+[   5763s] [ablation] early   w/o SupCon     seed   256  val F1 0.750  6 epochs  47s
+[   5831s] [ablation] early   w/o SupCon     seed   314  val F1 0.765  10 epochs  68s
+[   5889s] [ablation] early   w/o SupCon     seed   512  val F1 0.754  8 epochs  57s
+[   5951s] [ablation] early   w/o SupCon     seed   777  val F1 0.765  9 epochs  63s
+[   6030s] [ablation] early   w/o SupCon     seed  1234  val F1 0.753  12 epochs  79s
+[   6093s] [ablation] early   w/o SupCon     seed  2024  val F1 0.756  9 epochs  63s
+[   6145s] [ablation] early   w/o SupCon     seed  2025  val F1 0.744  7 epochs  52s
+[   6213s] [ablation] early   w/o SupCon     seed  2026  val F1 0.756  10 epochs  68s
+[   6276s] [ablation] early   w/o SupCon     seed  2027  val F1 0.767  9 epochs  63s
+[   6338s] [ablation] early   w/o node head  seed    11  val F1 0.764  10 epochs  62s
+[   6401s] [ablation] early   w/o node head  seed    23  val F1 0.750  10 epochs  63s
+[   6460s] [ablation] early   w/o node head  seed    42  val F1 0.769  9 epochs  58s
+[   6518s] [ablation] early   w/o node head  seed    77  val F1 0.757  9 epochs  58s
+[   6576s] [ablation] early   w/o node head  seed   101  val F1 0.759  9 epochs  59s
+[   6630s] [ablation] early   w/o node head  seed   123  val F1 0.756  8 epochs  54s
+[   6683s] [ablation] early   w/o node head  seed   256  val F1 0.754  8 epochs  53s
+[   6730s] [ablation] early   w/o node head  seed   314  val F1 0.753  7 epochs  47s
+[   6778s] [ablation] early   w/o node head  seed   512  val F1 0.746  7 epochs  47s
+[   6853s] [ablation] early   w/o node head  seed   777  val F1 0.761  12 epochs  75s
+[   6923s] [ablation] early   w/o node head  seed  1234  val F1 0.763  11 epochs  70s
+[   6993s] [ablation] early   w/o node head  seed  2024  val F1 0.759  11 epochs  70s
+[   7063s] [ablation] early   w/o node head  seed  2025  val F1 0.757  11 epochs  70s
+[   7121s] [ablation] early   w/o node head  seed  2026  val F1 0.770  8 epochs  58s
+[   7181s] [ablation] early   w/o node head  seed  2027  val F1 0.757  9 epochs  59s
+[   7202s] [ablation] view dropped: none        Macro-F1 0.755
+[   7226s] [ablation] view dropped: chain       Macro-F1 0.678
+[   7243s] [ablation] view dropped: timing      Macro-F1 0.736
+[   7263s] [ablation] view dropped: mining      Macro-F1 0.739
+[   7284s] [ablation] view dropped: transition  Macro-F1 0.726
+[   7304s] [ablation] view dropped: timestamp   Macro-F1 0.730
+[   7325s] [ablation] view dropped: difficulty  Macro-F1 0.751
+[   7344s] [ablation] view dropped: mempool     Macro-F1 0.667
+[   7344s] stage 'ablation' finished in 3956s
+[   7391s] [zeroday] held-out STUB  seed    11  flagged 0.93  novelty AUROC 0.86 (hybrid 0.36, dual 0.65)
+[   7449s] [zeroday] held-out STUB  seed    23  flagged 0.93  novelty AUROC 0.78 (hybrid 0.35, dual 0.55)
+[   7495s] [zeroday] held-out STUB  seed    42  flagged 0.93  novelty AUROC 0.81 (hybrid 0.36, dual 0.59)
+[   7542s] [zeroday] held-out STUB  seed    77  flagged 0.93  novelty AUROC 0.88 (hybrid 0.38, dual 0.66)
+[   7584s] [zeroday] held-out STUB  seed   101  flagged 0.90  novelty AUROC 0.89 (hybrid 0.35, dual 0.65)
+[   7638s] [zeroday] held-out STUB  seed   123  flagged 0.92  novelty AUROC 0.82 (hybrid 0.34, dual 0.59)
+[   7706s] [zeroday] held-out STUB  seed   256  flagged 0.92  novelty AUROC 0.68 (hybrid 0.33, dual 0.49)
+[   7763s] [zeroday] held-out STUB  seed   314  flagged 0.94  novelty AUROC 0.63 (hybrid 0.32, dual 0.46)
+[   7825s] [zeroday] held-out STUB  seed   512  flagged 0.93  novelty AUROC 0.82 (hybrid 0.36, dual 0.59)
+[   7871s] [zeroday] held-out STUB  seed   777  flagged 0.93  novelty AUROC 0.86 (hybrid 0.36, dual 0.63)
+[   7938s] [zeroday] held-out STUB  seed  1234  flagged 0.92  novelty AUROC 0.69 (hybrid 0.34, dual 0.51)
+[   7985s] [zeroday] held-out STUB  seed  2024  flagged 0.92  novelty AUROC 0.77 (hybrid 0.35, dual 0.56)
+[   8033s] [zeroday] held-out STUB  seed  2025  flagged 0.93  novelty AUROC 0.81 (hybrid 0.37, dual 0.59)
+[   8091s] [zeroday] held-out STUB  seed  2026  flagged 0.93  novelty AUROC 0.78 (hybrid 0.34, dual 0.56)
+[   8160s] [zeroday] held-out STUB  seed  2027  flagged 0.91  novelty AUROC 0.64 (hybrid 0.32, dual 0.46)
+[   8214s] [zeroday] held-out FAW   seed    11  flagged 0.39  novelty AUROC 0.77 (hybrid 0.76, dual 0.79)
+[   8271s] [zeroday] held-out FAW   seed    23  flagged 0.31  novelty AUROC 0.74 (hybrid 0.75, dual 0.76)
+[   8329s] [zeroday] held-out FAW   seed    42  flagged 0.30  novelty AUROC 0.77 (hybrid 0.76, dual 0.79)
+[   8391s] [zeroday] held-out FAW   seed    77  flagged 0.36  novelty AUROC 0.78 (hybrid 0.77, dual 0.80)
+[   8443s] [zeroday] held-out FAW   seed   101  flagged 0.29  novelty AUROC 0.72 (hybrid 0.73, dual 0.75)
+[   8489s] [zeroday] held-out FAW   seed   123  flagged 0.23  novelty AUROC 0.75 (hybrid 0.76, dual 0.78)
+[   8536s] [zeroday] held-out FAW   seed   256  flagged 0.33  novelty AUROC 0.74 (hybrid 0.75, dual 0.78)
+[   8577s] [zeroday] held-out FAW   seed   314  flagged 0.33  novelty AUROC 0.73 (hybrid 0.74, dual 0.76)
+[   8629s] [zeroday] held-out FAW   seed   512  flagged 0.30  novelty AUROC 0.75 (hybrid 0.75, dual 0.78)
+[   8688s] [zeroday] held-out FAW   seed   777  flagged 0.26  novelty AUROC 0.75 (hybrid 0.74, dual 0.77)
+[   8751s] [zeroday] held-out FAW   seed  1234  flagged 0.28  novelty AUROC 0.77 (hybrid 0.76, dual 0.79)
+[   8804s] [zeroday] held-out FAW   seed  2024  flagged 0.27  novelty AUROC 0.74 (hybrid 0.75, dual 0.76)
+[   8868s] [zeroday] held-out FAW   seed  2025  flagged 0.33  novelty AUROC 0.78 (hybrid 0.76, dual 0.79)
+[   8926s] [zeroday] held-out FAW   seed  2026  flagged 0.26  novelty AUROC 0.74 (hybrid 0.76, dual 0.78)
+[   8977s] [zeroday] held-out FAW   seed  2027  flagged 0.32  novelty AUROC 0.74 (hybrid 0.75, dual 0.77)
+[   9034s] [zeroday] held-out ECL   seed    11  flagged 0.76  novelty AUROC 0.77 (hybrid 0.66, dual 0.73)
+[   9091s] [zeroday] held-out ECL   seed    23  flagged 0.75  novelty AUROC 0.56 (hybrid 0.53, dual 0.56)
+[   9150s] [zeroday] held-out ECL   seed    42  flagged 0.76  novelty AUROC 0.77 (hybrid 0.65, dual 0.72)
+[   9220s] [zeroday] held-out ECL   seed    77  flagged 0.78  novelty AUROC 0.69 (hybrid 0.60, dual 0.65)
+[   9268s] [zeroday] held-out ECL   seed   101  flagged 0.75  novelty AUROC 0.71 (hybrid 0.61, dual 0.67)
+[   9315s] [zeroday] held-out ECL   seed   123  flagged 0.77  novelty AUROC 0.74 (hybrid 0.61, dual 0.70)
+[   9363s] [zeroday] held-out ECL   seed   256  flagged 0.75  novelty AUROC 0.80 (hybrid 0.64, dual 0.76)
+[   9426s] [zeroday] held-out ECL   seed   314  flagged 0.75  novelty AUROC 0.78 (hybrid 0.65, dual 0.73)
+[   9473s] [zeroday] held-out ECL   seed   512  flagged 0.78  novelty AUROC 0.66 (hybrid 0.61, dual 0.65)
+[   9531s] [zeroday] held-out ECL   seed   777  flagged 0.77  novelty AUROC 0.69 (hybrid 0.61, dual 0.66)
+[   9593s] [zeroday] held-out ECL   seed  1234  flagged 0.76  novelty AUROC 0.62 (hybrid 0.57, dual 0.61)
+[   9649s] [zeroday] held-out ECL   seed  2024  flagged 0.76  novelty AUROC 0.76 (hybrid 0.63, dual 0.72)
+[   9707s] [zeroday] held-out ECL   seed  2025  flagged 0.76  novelty AUROC 0.74 (hybrid 0.64, dual 0.70)
+[   9754s] [zeroday] held-out ECL   seed  2026  flagged 0.76  novelty AUROC 0.65 (hybrid 0.59, dual 0.63)
+[   9822s] [zeroday] held-out ECL   seed  2027  flagged 0.74  novelty AUROC 0.78 (hybrid 0.64, dual 0.73)
+[   9886s] [zeroday] held-out TW    seed    11  flagged 0.90  novelty AUROC 0.88 (hybrid 0.59, dual 0.81)
+[   9942s] [zeroday] held-out TW    seed    23  flagged 0.98  novelty AUROC 0.93 (hybrid 0.60, dual 0.83)
+[  10000s] [zeroday] held-out TW    seed    42  flagged 0.91  novelty AUROC 0.96 (hybrid 0.66, dual 0.87)
+[  10047s] [zeroday] held-out TW    seed    77  flagged 0.98  novelty AUROC 0.69 (hybrid 0.34, dual 0.51)
+[  10089s] [zeroday] held-out TW    seed   101  flagged 0.97  novelty AUROC 0.93 (hybrid 0.51, dual 0.81)
+[  10135s] [zeroday] held-out TW    seed   123  flagged 0.98  novelty AUROC 0.75 (hybrid 0.36, dual 0.57)
+[  10181s] [zeroday] held-out TW    seed   256  flagged 0.98  novelty AUROC 0.91 (hybrid 0.52, dual 0.81)
+[  10229s] [zeroday] held-out TW    seed   314  flagged 0.98  novelty AUROC 0.85 (hybrid 0.51, dual 0.74)
+[  10290s] [zeroday] held-out TW    seed   512  flagged 0.98  novelty AUROC 0.86 (hybrid 0.63, dual 0.79)
+[  10347s] [zeroday] held-out TW    seed   777  flagged 0.98  novelty AUROC 0.85 (hybrid 0.52, dual 0.74)
+[  10388s] [zeroday] held-out TW    seed  1234  flagged 0.98  novelty AUROC 0.86 (hybrid 0.42, dual 0.72)
+[  10444s] [zeroday] held-out TW    seed  2024  flagged 0.97  novelty AUROC 0.95 (hybrid 0.80, dual 0.92)
+[  10500s] [zeroday] held-out TW    seed  2025  flagged 0.98  novelty AUROC 0.91 (hybrid 0.78, dual 0.89)
+[  10541s] [zeroday] held-out TW    seed  2026  flagged 0.98  novelty AUROC 0.95 (hybrid 0.54, dual 0.85)
+[  10598s] [zeroday] held-out TW    seed  2027  flagged 0.98  novelty AUROC 0.85 (hybrid 0.40, dual 0.68)
+[  10649s] [zeroday] held-out FLOOD seed    11  flagged 0.14  novelty AUROC 0.67 (hybrid 0.98, dual 0.87)
+[  10705s] [zeroday] held-out FLOOD seed    23  flagged 0.14  novelty AUROC 0.68 (hybrid 0.98, dual 0.88)
+[  10752s] [zeroday] held-out FLOOD seed    42  flagged 0.14  novelty AUROC 0.70 (hybrid 0.98, dual 0.90)
+[  10820s] [zeroday] held-out FLOOD seed    77  flagged 0.35  novelty AUROC 0.75 (hybrid 0.98, dual 0.90)
+[  10878s] [zeroday] held-out FLOOD seed   101  flagged 0.13  novelty AUROC 0.69 (hybrid 0.98, dual 0.89)
+[  10925s] [zeroday] held-out FLOOD seed   123  flagged 0.08  novelty AUROC 0.59 (hybrid 0.97, dual 0.84)
+[  10973s] [zeroday] held-out FLOOD seed   256  flagged 0.14  novelty AUROC 0.75 (hybrid 0.98, dual 0.91)
+[  11009s] [zeroday] held-out FLOOD seed   314  flagged 0.10  novelty AUROC 0.57 (hybrid 0.98, dual 0.85)
+[  11055s] [zeroday] held-out FLOOD seed   512  flagged 0.08  novelty AUROC 0.66 (hybrid 0.98, dual 0.88)
+[  11098s] [zeroday] held-out FLOOD seed   777  flagged 0.07  novelty AUROC 0.67 (hybrid 0.98, dual 0.88)
+[  11150s] [zeroday] held-out FLOOD seed  1234  flagged 0.15  novelty AUROC 0.74 (hybrid 0.98, dual 0.90)
+[  11198s] [zeroday] held-out FLOOD seed  2024  flagged 0.18  novelty AUROC 0.58 (hybrid 0.98, dual 0.83)
+[  11249s] [zeroday] held-out FLOOD seed  2025  flagged 0.31  novelty AUROC 0.79 (hybrid 0.98, dual 0.93)
+[  11290s] [zeroday] held-out FLOOD seed  2026  flagged 0.11  novelty AUROC 0.81 (hybrid 0.98, dual 0.94)
+[  11336s] [zeroday] held-out FLOOD seed  2027  flagged 0.14  novelty AUROC 0.68 (hybrid 0.98, dual 0.88)
+[  11336s] stage 'zeroday' finished in 3992s
+[  11342s] [real] imported block-arrival-times -> data_real/btc_arrivals.csv
+[  11342s] [real] imported qubic -> data_real/xmr_qubic2025.csv
+[  11342s] [real] imported stale-blocks -> data_real/calibration/btc_stale_blocks.csv
+[  11342s] [real] simulating 476 chains for the chain-view corpus
+[  11350s] [real] detector 'headers': simulated test ROC-AUC 0.918, recall 0.74 at FPR 0.008
+[  11351s] [real] detector 'headers, no difficulty': simulated test ROC-AUC 0.915, recall 0.74 at FPR 0.009
+[  11354s] [real] detector 'headers + arrival times': simulated test ROC-AUC 0.959, recall 0.80 at FPR 0.008
+[  11355s] [real] detector 'headers + stale blocks': simulated test ROC-AUC 0.964, recall 0.82 at FPR 0.009
+[  11357s] [real] detector 'headers + stale blocks, no miner identity': simulated test ROC-AUC 0.954, recall 0.81 at FPR 0.015
+[  11358s] [real] detector 'headers, no difficulty, no miner identity': simulated test ROC-AUC 0.817, recall 0.60 at FPR 0.011
+[  11358s] [real] simulated example simulated_example_majority.csv: 335 blocks, 58 flagged, detector 'headers'
+[  11361s] [real] detector 'headers + stale blocks, no difficulty, no miner identity': simulated test ROC-AUC 0.953, recall 0.80 at FPR 0.011
+[  11380s] [real] REAL btc_arrivals.csv: 560304 blocks, 28 flagged, detector 'headers + stale blocks, no difficulty, no miner identity'
+[  11383s] [real] REAL xmr_qubic2025.csv: 55938 blocks, 6251 flagged, detector 'headers + stale blocks, no difficulty, no miner identity'
+[  11383s] [real] calibration: 5 quantities compared with the simulator
+[  11390s] [report] 15 figures in figures/, 24 tables in tables/
+[  11390s] done in 11390s. Outputs: figures/, tables/, csv/

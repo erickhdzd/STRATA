@@ -1,0 +1,38 @@
+{
+ "python": "3.15.2",
+ "platform": "Linux-7.3.4+deb14-amd64-x86_64-with-glibc2.43",
+ "machine": "x86_64",
+ "processor": "",
+ "cpu_count": 24,
+ "numpy": "2.5.5",
+ "scipy": "1.18.1",
+ "pandas": "3.1.1",
+ "scikit_learn": "1.9.1",
+ "torch": "2.15.0+cu132",
+ "cuda_available": true,
+ "cuda": "13.2",
+ "gpu": "NVIDIA GeForce RTX 4060 Ti",
+ "profile": "review",
+ "seeds": [
+  11,
+  23,
+  42,
+  77,
+  101,
+  123,
+  256,
+  314,
+  512,
+  777,
+  1234,
+  2024,
+  2025,
+  2026,
+  2027
+ ],
+ "data_seed": 20261111,
+ "stages": [
+  "real",
+  "report"
+ ]
+}

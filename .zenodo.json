@@ -1,0 +1,24 @@
+{
+  "title": "STRATA: An Observability-Aware Benchmark for Cross-Layer Attack Detection in Proof-of-Work Blockchains",
+  "description": "Official software implementation and reference results of STRATA, an observability-aware benchmark for cross-layer attack detection in Proof-of-Work blockchains.",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Hernández Díaz, Erick Armando",
+      "orcid": "0000-0001-5651-6290"
+    }
+  ],
+  "keywords": [
+    "Blockchain",
+    "Proof-of-Work",
+    "Cybersecurity",
+    "Deep Learning",
+    "Graph Neural Networks",
+    "Transformers",
+    "Attack Detection",
+    "Retrieval-Augmented Classification",
+    "Scientific Reproducibility"
+  ]
+}

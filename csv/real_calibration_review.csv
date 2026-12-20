@@ -1,0 +1,6 @@
+quantity,real,simulated,unit,source,n_real,note
+"stale blocks per block, last 100,000 heights",0.00155,0.0009615384615384616,fraction,bitcoin-data/stale-blocks,155,crowd-sourced: a lower bound
+"arrival spread between observers, median",0.2690000534057617,0.6568056671239901,s,bitcoin-data/block-arrival-times,541259,"both max-min; count-matched sampling, 1063 simulated blocks; geography unmatched"
+"arrival spread between observers, 90th percentile",12.256200027465832,1.8533082461843158,s,bitcoin-data/block-arrival-times,541259,as above
+coefficient of variation of block intervals,1.001089867517598,1.0,ratio,bitcoin-data/block-arrival-times,560193,simulated value is the exponential ideal
+orphan blocks per main-chain block during the Qubic campaign,0.05373806714576853,,fraction,Qubic selfish-mining study,55938,"attack period, not normal operation"

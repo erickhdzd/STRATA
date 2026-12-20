@@ -1,0 +1,12 @@
+# Maintenance dependency declarations (December 2026), not the original Review lock.
+# PyTorch build must match the platform; inspect reproduce.py setup --dry-run.
+# Original Review: Python 3.15.2, torch 2.15.0+cu132, pandas 3.1.1.
+# Confirm actual installed versions with pip freeze; sklearn pin retained pending confirmation.
+torch==2.16.0
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.2
+scikit-learn==1.9.1
+matplotlib==3.11.2
+mps==0.20.16
+scipy-stubs==1.18.1.1

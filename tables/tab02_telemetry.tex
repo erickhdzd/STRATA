@@ -1,0 +1,62 @@
+\begin{table}[t]
+\centering
+\caption{Telemetry variables by view and task.}
+\label{tab:tab02_telemetry}
+\begin{tabular}{llll}
+\toprule
+Feature & View & Scope & Early task \\
+\midrule
+hdef\_mean & chain & global & yes \\
+hdef\_max & chain & global & yes \\
+hdef\_std & chain & global & yes \\
+unique\_tips & chain & global & yes \\
+consensus\_ratio & chain & global & yes \\
+second\_share & chain & global & yes \\
+tip\_age & timing & global & yes \\
+blocks\_new & timing & global & yes \\
+interval\_last & timing & global & yes \\
+interval\_mean & timing & global & yes \\
+interval\_std & timing & global & yes \\
+interval\_min & timing & global & yes \\
+rate\_ratio & timing & global & yes \\
+burst\_frac & timing & global & yes \\
+miner\_unique & mining & global & yes \\
+miner\_top & mining & global & yes \\
+miner\_hhi & mining & global & yes \\
+miner\_run & mining & global & yes \\
+luck\_min & mining & global & yes \\
+luck\_max & mining & global & yes \\
+new\_miner\_share & mining & global & yes \\
+tip\_changed & transition & global & yes \\
+stale\_new & transition & global & yes \\
+stale\_rate & transition & global & yes \\
+reorg\_frac & transition & global & no \\
+reorg\_depth\_max & transition & global & no \\
+reorg\_depth\_mean & transition & global & no \\
+blocks\_removed & transition & global & no \\
+reorg\_recent & transition & global & no \\
+ts\_lag\_mean & timestamp & global & yes \\
+ts\_lag\_max & timestamp & global & yes \\
+ts\_lag\_min & timestamp & global & yes \\
+ts\_disorder & timestamp & global & yes \\
+mtp\_gap & timestamp & global & yes \\
+diff\_change & difficulty & global & yes \\
+hashrate\_est & difficulty & global & yes \\
+mp\_backlog & mempool & global & yes \\
+mp\_lowfee & mempool & global & yes \\
+mp\_fee & mempool & global & yes \\
+mp\_fullness & mempool & global & yes \\
+mp\_txrate & mempool & global & yes \\
+mp\_delay & mempool & global & yes \\
+n\_hdef & node & per monitor & yes \\
+n\_tip\_age & node & per monitor & yes \\
+n\_on\_modal & node & per monitor & yes \\
+n\_tip\_changed & node & per monitor & yes \\
+n\_recv\_lag & node & per monitor & yes \\
+n\_stale\_seen & node & per monitor & yes \\
+n\_reorg\_depth & node & per monitor & no \\
+n\_is\_miner & node & per monitor & yes \\
+n\_degree & node & per monitor & yes \\
+\bottomrule
+\end{tabular}
+\end{table}

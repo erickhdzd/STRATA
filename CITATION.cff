@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this release."
+title: "STRATA: An Observability-Aware Benchmark for Cross-Layer Attack Detection in Proof-of-Work Blockchains"
+type: software
+authors:
+  - family-names: "Hernández Díaz"
+    given-names: "Erick Armando"
+    orcid: "https://orcid.org/0000-0001-5651-6290"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/erickhdzd/STRATA"
+url: "https://github.com/erickhdzd/STRATA"
+keywords:
+  - "Blockchain"
+  - "Proof-of-Work"
+  - "Cybersecurity"
+  - "Deep Learning"
+  - "Graph Neural Networks"
+  - "Transformers"
+  - "Attack Detection"
+  - "Retrieval-Augmented Classification"
+  - "Scientific Reproducibility"

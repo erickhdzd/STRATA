@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "protocol": "STRATA empirical reference",
+  "sources": {
+    "qubic": {
+      "commit": "33c7473e98f593273a0e5dba6086f26f9283bc6b"
+    },
+    "block-arrival-times": {
+      "commit": "1bb1c1b750dcc4633a54f01cbaaed8d789c3f4c0"
+    },
+    "stale-blocks": {
+      "commit": "2b71614e7c85129aee7f6acfc767985226b53895"
+    }
+  },
+  "files": {
+    "data_real/btc_arrivals.csv": {
+      "sha256": "e6483bf55867c363e0ed2bb838ab29b293413e860d45f7951f31e6436a07e4ee",
+      "bytes": 53978362
+    },
+    "data_real/calibration/btc_block_arrivals.csv": {
+      "sha256": "74d449642bb78201af9497f63cbe6c2000a9a0479e88acc695ebf440f6ca19ea",
+      "bytes": 60010704
+    },
+    "data_real/calibration/btc_stale_blocks.csv": {
+      "sha256": "deec532a12746d28814f6398186057c76409a612559d24cebf5a6938880bc9ce",
+      "bytes": 352211
+    },
+    "data_real/xmr_qubic2025.csv": {
+      "sha256": "7b9fa4ad6127e437291fcb2ed34297e864b5155f9b32ad8bc146fc0b965772c6",
+      "bytes": 5370090
+    }
+  },
+  "sidecars": {
+    "data_real/btc_arrivals.json": {
+      "sha256": "aa445227333eb01e1edab888fcc6d3580e6235105fbbcc0acf832bb92ba1eca6",
+      "bytes": 385
+    },
+    "data_real/xmr_qubic2025.json": {
+      "sha256": "32b5e679eddeeb84b757b11c477717eabd63f113c17a0ef688cacfe1cca2010d",
+      "bytes": 1474
+    }
+  }
+}

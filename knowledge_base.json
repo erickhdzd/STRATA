@@ -1,0 +1,150 @@
+{
+  "version": "1.0",
+  "note": "Threat knowledge base used by the retrieval stage. Each card lists the telemetry symptoms that the literature associates with an attack (weights 1-3 = how characteristic the symptom is). The cards were written from the cited papers before any experiment was run and must stay frozen during evaluation. Add a card to make a new attack attributable without retraining.",
+  "symptoms": {
+    "views_diverge": "monitor views disagree: several tips, lower consensus ratio, height deficits",
+    "split_views": "a sizeable second group of monitors follows another tip (bimodal views)",
+    "localized_lag": "one or very few monitors are far behind while the rest agree",
+    "slow_blocks": "blocks arrive more slowly than the target interval",
+    "fast_blocks": "blocks arrive faster than the target interval",
+    "bursty_blocks": "several blocks are first seen almost at the same time",
+    "irregular_intervals": "unusually dispersed inter-block times",
+    "stalled_tip": "the best tip has not changed for an unusually long time",
+    "miner_concentration": "few miners produce most of the recent blocks",
+    "long_miner_run": "one miner produces a long run of consecutive blocks",
+    "pool_underperforms": "a known pool finds far fewer blocks than its declared hash rate predicts",
+    "pool_overperforms": "a known pool finds far more blocks than its declared hash rate predicts",
+    "unknown_miner": "recent blocks come from a miner that had no declared hash rate",
+    "stale_blocks": "more stale (orphaned) blocks than propagation delay explains",
+    "reorg": "monitors replace their tip with a block that does not extend it",
+    "deep_reorg": "reorganisations several blocks deep",
+    "late_announcement": "blocks are first seen long after their header timestamp (withheld blocks)",
+    "future_timestamps": "header timestamps ahead of the time the block is first seen",
+    "timestamp_disorder": "header timestamps go backwards along the chain",
+    "frozen_clock": "median-time-past stops advancing with real time",
+    "difficulty_drop": "difficulty falls over the last periods",
+    "difficulty_rise": "difficulty rises over the last periods",
+    "hashrate_drop": "implied hash rate falls",
+    "hashrate_surge": "implied hash rate rises",
+    "backlog": "the mempool backlog grows",
+    "lowfee_spam": "the backlog is dominated by low-fee transactions",
+    "fee_pressure": "the fee needed for next-block inclusion rises",
+    "full_blocks": "blocks are full",
+    "tx_surge": "transactions arrive much faster than usual",
+    "slow_confirmation": "transactions wait longer to be confirmed"
+  },
+  "cards": [
+    {
+      "id": "DS", "name": "Double spending (private-branch race)", "layer": "consensus", "kind": "attack",
+      "summary": "The adversary pays a merchant, mines a conflicting branch in private and releases it once the payment has the required confirmations and the private branch is longer.",
+      "mechanism": "Success depends on the adversary's hash share and on the confirmation depth. Failed attempts are abandoned silently and leave almost no public trace; a successful one ends in a reorganisation at least as deep as the confirmation target.",
+      "symptoms": {"deep_reorg": 3, "reorg": 2, "late_announcement": 3, "stale_blocks": 2, "long_miner_run": 2, "slow_blocks": 1, "unknown_miner": 1, "bursty_blocks": 1},
+      "response": ["Raise the number of confirmations required for large deposits.", "Flag transactions that were confirmed in the replaced branch and are missing or conflicting in the new one.", "Identify the miner of the releasing branch and compare its recent block share with its declared hash rate."],
+      "references": ["Rosenfeld, Analysis of Hashrate-Based Double Spending, 2014", "Grunspan and Perez-Marco, Double Spend Races, IJTAF 2018", "Gervais et al., On the Security and Performance of Proof of Work Blockchains, CCS 2016"]
+    },
+    {
+      "id": "SM", "name": "Selfish mining (SM1)", "layer": "consensus", "kind": "attack",
+      "summary": "A pool withholds the blocks it finds and reveals them selectively to orphan honest blocks and earn more than its fair share.",
+      "mechanism": "With a lead of one the pool matches every honest block (a tie that honest miners resolve by first arrival); with a lead of two it reveals everything and wins. Honest work is wasted in proportion to the pool's share and connectivity.",
+      "symptoms": {"stale_blocks": 3, "late_announcement": 3, "reorg": 2, "bursty_blocks": 2, "pool_overperforms": 2, "long_miner_run": 2, "miner_concentration": 1, "slow_blocks": 1},
+      "response": ["Test the run lengths of consecutive blocks per pool against its hash share.", "Compare first-seen times with header timestamps of the pool's blocks.", "Consider uniform tie-breaking or freshness-preferred fork choice."],
+      "references": ["Eyal and Sirer, Majority Is Not Enough, FC 2014", "Sapirshtein et al., Optimal Selfish Mining Strategies in Bitcoin, FC 2016", "Li, Campajola and Tessone, Statistical Detection of Selfish Mining, Sci. Rep. 2024", "Bahrani and Weinberg, Undetectable Selfish Mining, EC 2024"]
+    },
+    {
+      "id": "STUB", "name": "Stubborn mining", "layer": "consensus", "kind": "attack",
+      "summary": "Generalisation of selfish mining in which the pool keeps withholding in situations where SM1 would reveal or give up (lead-, equal-fork- and trail-stubborn).",
+      "mechanism": "The pool reveals only one block when its lead drops to two, keeps racing after winning a tie, or keeps mining on a branch that is already behind. Races last longer and losing branches are longer than with SM1.",
+      "symptoms": {"stale_blocks": 3, "late_announcement": 3, "reorg": 3, "deep_reorg": 2, "bursty_blocks": 2, "long_miner_run": 2, "pool_underperforms": 1, "pool_overperforms": 1, "views_diverge": 1},
+      "response": ["Same monitoring as selfish mining; look for repeated ties won by the same pool and for stale branches longer than one block.", "Track how long competing branches stay alive."],
+      "references": ["Nayak et al., Stubborn Mining: Generalizing Selfish Mining and Combining with an Eclipse Attack, EuroS&P 2016"]
+    },
+    {
+      "id": "MAJ", "name": "Majority (51%) attack", "layer": "consensus", "kind": "attack",
+      "summary": "An adversary with most of the hash power, typically rented, rewrites recent history or censors every block that is not its own.",
+      "mechanism": "In the rewriting variant a long private branch replaces tens to thousands of blocks at once. In the censoring variant the adversary only builds on its own blocks, so honest blocks are orphaned continuously.",
+      "symptoms": {"deep_reorg": 3, "unknown_miner": 3, "long_miner_run": 3, "miner_concentration": 2, "stale_blocks": 2, "late_announcement": 2, "hashrate_surge": 2, "reorg": 1},
+      "response": ["Halt deposits and withdrawals; raise confirmation requirements.", "Check hash-rate rental markets for a matching spike.", "Consider checkpointing or a finality gadget while the attack lasts."],
+      "references": ["Gervais et al., CCS 2016", "Lovejoy, Reorgs on Bitcoin Gold: Counterattacks in the Wild, MIT DCI 2020", "Bitquery, Ethereum Classic Attack, 8 August 2020"]
+    },
+    {
+      "id": "TW", "name": "Time-warp / timestamp manipulation", "layer": "protocol", "kind": "attack",
+      "summary": "A majority miner sets header timestamps as far back as the median-time-past rule allows and only the last block of each difficulty period to the real time, so the measured period looks longer and the difficulty falls.",
+      "mechanism": "It exploits the fact that retargeting periods do not overlap. Each period the difficulty can fall by the clamp factor while block production accelerates.",
+      "symptoms": {"frozen_clock": 3, "late_announcement": 3, "difficulty_drop": 3, "fast_blocks": 3, "unknown_miner": 2, "long_miner_run": 2, "stale_blocks": 1, "timestamp_disorder": 1, "bursty_blocks": 1},
+      "response": ["Constrain the timestamp of the first block of a period relative to the last block of the previous one (BIP 54).", "Alert when median-time-past stops tracking wall-clock time."],
+      "references": ["Poinsot and Corallo, BIP 54: Consensus Cleanup", "Yaish, Stern and Zohar, Uncle Maker, CCS 2023"]
+    },
+    {
+      "id": "FAW", "name": "Fork after withholding", "layer": "pool", "kind": "attack",
+      "summary": "Part of the adversary's power infiltrates a victim pool, withholds the full solutions it finds and submits one only when an outsider publishes a block, forcing a fork.",
+      "mechanism": "It is always at least as profitable as plain block withholding. The victim pool produces fewer blocks than its reported hash rate predicts, and its blocks tend to appear right after a competitor's block.",
+      "symptoms": {"pool_underperforms": 3, "stale_blocks": 3, "bursty_blocks": 2, "reorg": 1, "late_announcement": 2, "views_diverge": 1},
+      "response": ["Compare the victim pool's block yield with its share statistics over long windows.", "Inspect forks in which one branch belongs to the same pool repeatedly.", "Consider two-phase proof-of-work or reward schemes that punish stale submissions."],
+      "references": ["Kwon et al., Be Selfish and Avoid Dilemmas: Fork After Withholding Attacks on Bitcoin, CCS 2017", "Eyal, The Miner's Dilemma, S&P 2015", "Rosenfeld, Analysis of Bitcoin Pooled Mining Reward Systems, 2011"]
+    },
+    {
+      "id": "ECL", "name": "Eclipse", "layer": "network", "kind": "attack",
+      "summary": "The adversary monopolises the connections of a few nodes and decides which blocks they see and when.",
+      "mechanism": "The victims work on a stale view: their height falls behind and, if they mine, their blocks never reach the network until the eclipse ends.",
+      "symptoms": {"localized_lag": 3, "views_diverge": 2, "pool_underperforms": 2, "stale_blocks": 1, "slow_blocks": 1},
+      "response": ["Compare the suspected node's tip with independent vantage points.", "Rotate peers, add anchor connections and diversify by network prefix.", "Treat the victim's recent confirmations as unsafe."],
+      "references": ["Heilman et al., Eclipse Attacks on Bitcoin's Peer-to-Peer Network, USENIX Security 2015", "Nayak et al., EuroS&P 2016"]
+    },
+    {
+      "id": "PART", "name": "Routing partition (BGP hijack)", "layer": "network", "kind": "attack",
+      "summary": "An AS-level adversary hijacks prefixes and cuts the network in two components that keep mining separately.",
+      "mechanism": "Each side grows its own chain at a rate proportional to its hash share. When the cut heals, the side with less work is reorganised deeply.",
+      "symptoms": {"split_views": 3, "views_diverge": 3, "slow_blocks": 2, "hashrate_drop": 2, "stale_blocks": 2, "deep_reorg": 2, "pool_underperforms": 1},
+      "response": ["Correlate with BGP monitors for hijacked prefixes that host nodes or pools.", "Pause settlement until views converge; expect a deep reorganisation on the smaller side."],
+      "references": ["Apostolaki, Zohar and Vanbever, Hijacking Bitcoin: Routing Attacks on Cryptocurrencies, S&P 2017", "Saad et al., Partitioning Attacks on Bitcoin, ICDCS 2019"]
+    },
+    {
+      "id": "DELAY", "name": "Block-delay attack", "layer": "network", "kind": "attack",
+      "summary": "An on-path adversary delays the delivery of blocks to a set of nodes without disconnecting them.",
+      "mechanism": "Victims are uninformed of the latest blocks for a fraction of the time, waste mining power on stale tips and are exposed to double spending, while the connection looks healthy.",
+      "symptoms": {"views_diverge": 3, "stale_blocks": 2, "reorg": 2, "split_views": 1, "stalled_tip": 1, "irregular_intervals": 1},
+      "response": ["Measure per-peer block arrival lag against independent vantage points.", "Request blocks from several peers; shorten block-request timeouts."],
+      "references": ["Apostolaki, Zohar and Vanbever, S&P 2017", "Gervais et al., Tampering with the Delivery of Blocks and Transactions in Bitcoin, CCS 2015"]
+    },
+    {
+      "id": "FLOOD", "name": "Transaction flooding", "layer": "protocol", "kind": "attack",
+      "summary": "The adversary floods the mempool with unconfirmed transactions, usually low-fee or dust, to delay other users and push fees up.",
+      "mechanism": "The backlog grows faster than block capacity can clear it. Blocks stay full and the share of low-fee transactions in the backlog jumps.",
+      "symptoms": {"backlog": 3, "lowfee_spam": 3, "tx_surge": 3, "slow_confirmation": 2, "fee_pressure": 2, "full_blocks": 1},
+      "response": ["Raise the minimum relay fee and apply age- and size-based eviction.", "Rate-limit peers that announce bursts of low-fee transactions."],
+      "references": ["Saad et al., Mempool Optimization for Defending Against DDoS Attacks in PoW-based Blockchain Systems, ICBC 2019", "Baqer et al., Stressing Out: Bitcoin Stress Testing, FC Workshops 2016"]
+    },
+    {
+      "id": "BENIGN_HASH_DROP", "name": "Benign hash-rate drop", "layer": "consensus", "kind": "benign",
+      "summary": "Pools go offline (maintenance, power curtailment, regulation).",
+      "mechanism": "Blocks slow down until the difficulty adapts; the affected pools find fewer blocks than declared.",
+      "symptoms": {"slow_blocks": 3, "hashrate_drop": 3, "pool_underperforms": 2, "difficulty_drop": 1, "stalled_tip": 1},
+      "response": ["No action; confirm with pool status pages."],
+      "references": []
+    },
+    {
+      "id": "BENIGN_NEWCOMER", "name": "Benign new miner", "layer": "consensus", "kind": "benign",
+      "summary": "A new honest miner joins and publishes its blocks immediately.",
+      "mechanism": "Blocks speed up until the difficulty adapts; an unknown label appears, but there is no withholding and no reorganisation.",
+      "symptoms": {"unknown_miner": 3, "hashrate_surge": 2, "fast_blocks": 2, "difficulty_rise": 1},
+      "response": ["Watch the newcomer's share; alert if it approaches a majority."],
+      "references": []
+    },
+    {
+      "id": "BENIGN_NET_SLOW", "name": "Benign network degradation", "layer": "network", "kind": "benign",
+      "summary": "Congestion or an outage slows propagation for everybody.",
+      "mechanism": "More natural forks and brief disagreement among views, without a persistent victim set.",
+      "symptoms": {"stale_blocks": 2, "views_diverge": 2, "irregular_intervals": 1},
+      "response": ["No action; confirm with Internet health monitors."],
+      "references": ["Decker and Wattenhofer, Information Propagation in the Bitcoin Network, P2P 2013"]
+    },
+    {
+      "id": "BENIGN_TX_BURST", "name": "Benign transaction burst", "layer": "protocol", "kind": "benign",
+      "summary": "Organic demand peak (market volatility, token launch).",
+      "mechanism": "Backlog and fees rise together because users outbid each other; the low-fee share does not jump.",
+      "symptoms": {"backlog": 2, "fee_pressure": 3, "full_blocks": 2, "tx_surge": 2, "slow_confirmation": 2},
+      "response": ["No action."],
+      "references": []
+    }
+  ]
+}

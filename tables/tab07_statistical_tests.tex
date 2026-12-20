@@ -1,0 +1,37 @@
+\begin{table}[t]
+\centering
+\caption{Macro-F1 on test endpoints (mean over seeds) with a 95\% simulation-bootstrap interval, and the comparison of the reference (STRATA+R when trained) with every model: mean of reference minus model, seeds in which the reference is better, paired Wilcoxon signed-rank p-value over seeds with Holm correction, and Cliff's delta (positive when the reference is better). general task: Friedman chi2 = 174.7, p = 5.3e-31, Nemenyi critical difference = 4.71 ranks. early task: Friedman chi2 = 174.6, p = 5.5e-31, Nemenyi critical difference = 4.71 ranks.}
+\label{tab:tab07_statistical_tests}
+\begin{tabular}{lllllllll}
+\toprule
+Task & Model & Macro-F1 & 95\% CI & Ref. minus model 95\% CI & Ref. minus model & Seeds ref. wins & p (Holm) & Cliff's delta \\
+\midrule
+general & LR & 0.5786 & [0.560, 0.596] & [0.1735, 0.2048] & 0.1893 & 15/15 & 0.0007 & 1.0000 \\
+general & RF & 0.6858 & [0.663, 0.707] & [0.0670, 0.0967] & 0.0821 & 15/15 & 0.0007 & 1.0000 \\
+general & HGB & 0.6902 & [0.669, 0.709] & [0.0626, 0.0918] & 0.0776 & 15/15 & 0.0007 & 1.0000 \\
+general & HGB-win & 0.7581 & [0.734, 0.779] & [-0.0043, 0.0228] & 0.0097 & 15/15 & 0.0007 & 1.0000 \\
+general & MLP & 0.6693 & [0.647, 0.687] & [0.0856, 0.1115] & 0.0986 & 15/15 & 0.0007 & 1.0000 \\
+general & CNN1D & 0.7320 & [0.708, 0.752] & [0.0260, 0.0467] & 0.0359 & 15/15 & 0.0007 & 1.0000 \\
+general & LSTM & 0.7200 & [0.698, 0.739] & [0.0370, 0.0588] & 0.0479 & 15/15 & 0.0007 & 1.0000 \\
+general & GRU & 0.7381 & [0.716, 0.758] & [0.0198, 0.0396] & 0.0298 & 15/15 & 0.0007 & 1.0000 \\
+general & CNN-LSTM & 0.7218 & [0.699, 0.742] & [0.0348, 0.0582] & 0.0461 & 15/15 & 0.0007 & 1.0000 \\
+general & Transformer & 0.7438 & [0.721, 0.763] & [0.0167, 0.0313] & 0.0241 & 15/15 & 0.0007 & 1.0000 \\
+general & GCN-GRU & 0.7466 & [0.724, 0.766] & [0.0130, 0.0297] & 0.0212 & 15/15 & 0.0007 & 1.0000 \\
+general & STRATA & 0.7621 & [0.739, 0.782] & [0.0036, 0.0078] & 0.0058 & 14/15 & 0.0007 & 0.6978 \\
+general & STRATA+R & 0.7679 & [0.745, 0.788] & [0.0000, 0.0000] & ref. &  &  &  \\
+early & LR & 0.5726 & [0.553, 0.590] & [0.1744, 0.2078] & 0.1919 & 15/15 & 0.0007 & 1.0000 \\
+early & RF & 0.6814 & [0.659, 0.703] & [0.0680, 0.0986] & 0.0831 & 15/15 & 0.0007 & 1.0000 \\
+early & HGB & 0.6820 & [0.660, 0.701] & [0.0667, 0.0986] & 0.0826 & 15/15 & 0.0007 & 1.0000 \\
+early & HGB-win & 0.7547 & [0.730, 0.775] & [-0.0038, 0.0232] & 0.0098 & 14/15 & 0.0007 & 0.8667 \\
+early & MLP & 0.6649 & [0.642, 0.684] & [0.0861, 0.1134] & 0.0997 & 15/15 & 0.0007 & 1.0000 \\
+early & CNN1D & 0.7270 & [0.703, 0.748] & [0.0279, 0.0476] & 0.0376 & 15/15 & 0.0007 & 1.0000 \\
+early & LSTM & 0.7137 & [0.690, 0.735] & [0.0390, 0.0632] & 0.0509 & 15/15 & 0.0007 & 1.0000 \\
+early & GRU & 0.7323 & [0.709, 0.753] & [0.0210, 0.0448] & 0.0323 & 15/15 & 0.0007 & 1.0000 \\
+early & CNN-LSTM & 0.7184 & [0.695, 0.740] & [0.0335, 0.0594] & 0.0461 & 15/15 & 0.0007 & 1.0000 \\
+early & Transformer & 0.7385 & [0.716, 0.758] & [0.0173, 0.0352] & 0.0261 & 15/15 & 0.0007 & 1.0000 \\
+early & GCN-GRU & 0.7396 & [0.717, 0.760] & [0.0157, 0.0352] & 0.0249 & 15/15 & 0.0007 & 1.0000 \\
+early & STRATA & 0.7592 & [0.735, 0.778] & [0.0029, 0.0074] & 0.0053 & 14/15 & 0.0007 & 0.4489 \\
+early & STRATA+R & 0.7646 & [0.740, 0.784] & [0.0000, 0.0000] & ref. &  &  &  \\
+\bottomrule
+\end{tabular}
+\end{table}

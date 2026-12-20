@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\caption{Localization coverage and accuracy, including uncovered endpoints.}
+\label{tab:revision_localization_independent}
+\begin{tabular}{llllll}
+\toprule
+split & loc\_hit1 & loc\_ap & loc\_n & loc\_coverage & loc\_hit1\_all \\
+\midrule
+test & 0.964 & 0.969 & 1622 & 0.870 & 0.839 \\
+ood\_attack & 0.928 & 0.928 & 695 & 0.972 & 0.902 \\
+ood\_network & 0.928 & 0.945 & 694 & 0.960 & 0.891 \\
+ood\_combined & 0.894 & 0.913 & 739 & 0.979 & 0.875 \\
+ood\_stealth & 0.958 & 0.943 & 495 & 0.832 & 0.797 \\
+ood\_profile & 0.971 & 0.979 & 621 & 0.870 & 0.845 \\
+ood\_tail & 0.913 & 0.944 & 644 & 0.913 & 0.834 \\
+cov8 & 0.945 & 0.963 & 1389 & 0.745 & 0.704 \\
+cov4 & 0.920 & 0.951 & 1208 & 0.648 & 0.596 \\
+test\_normal &  &  & 0 &  &  \\
+\bottomrule
+\end{tabular}
+\end{table}
