@@ -20,3 +20,15 @@ keywords:
   - "Attack Detection"
   - "Retrieval-Augmented Classification"
   - "Scientific Reproducibility"
+references:
+  - type: data
+    title: "STRATA: An Observability-Aware Benchmark for Cross-Layer Attack Detection in Proof-of-Work Blockchains — Experimental Artifacts v1.0.0"
+    authors:
+      - family-names: "Hernández Díaz"
+        given-names: "Erick Armando"
+        orcid: "https://orcid.org/0000-0001-5651-6290"
+    version: "1.0.0"
+    year: 2026
+    publisher: "Zenodo"
+    doi: "10.5281/zenodo.25466794"
+    url: "https://doi.org/10.5281/zenodo.25466794"

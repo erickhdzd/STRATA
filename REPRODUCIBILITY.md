@@ -125,3 +125,15 @@ This may refit the reduced chain detector and regenerate reports; it does not re
 ## 7. Archive and provenance
 
 Keep the original and amended manifests, empirical reference, source revisions, dependency locks, maintenance version snapshot, tests, code, data, predictions, available checkpoints, figures and tables. Preserve third-party licenses. Do not redistribute restricted data without permission. The public distribution is a curated subset of the complete private canonical backup. The official software repository is https://github.com/erickhdzd/STRATA. Record any later maintenance changes separately from the scientific reference.
+
+## Archived experimental artifacts
+
+The versioned experimental artifacts accompanying STRATA are publicly archived on Zenodo.
+
+- Dataset version: 1.0.0
+- Version DOI: [10.5281/zenodo.25466794](https://doi.org/10.5281/zenodo.25466794)
+- Concept DOI: [10.5281/zenodo.25466793](https://doi.org/10.5281/zenodo.25466793)
+- Publisher: Zenodo
+- Author-owned artifacts: CC BY 4.0
+
+Use the version-specific DOI when citing the experimental reference artifacts. Third-party materials retain their respective licenses. See LICENSING.md.

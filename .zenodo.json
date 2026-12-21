@@ -20,5 +20,13 @@
     "Attack Detection",
     "Retrieval-Augmented Classification",
     "Scientific Reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25466794",
+      "relation": "isSupplementedBy",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    }
   ]
 }

@@ -80,3 +80,15 @@ Only Review supports the journal results. Smoke and fast are functional/reduced 
 ## Citation and license
 
 Cite the journal manuscript and the accepted ACDSA 2027 precursor using their final bibliographic metadata when available. The official repository is https://github.com/erickhdzd/STRATA. See `CITATION.cff` for software citation metadata, `LICENSE` for the MIT software license and `LICENSING.md` for experimental artifact licensing and third-party conditions. Archival DOI information will be added when available.
+
+## Archived experimental artifacts
+
+The versioned experimental artifacts accompanying STRATA are publicly archived on Zenodo.
+
+- Dataset version: 1.0.0
+- Version DOI: [10.5281/zenodo.25466794](https://doi.org/10.5281/zenodo.25466794)
+- Concept DOI: [10.5281/zenodo.25466793](https://doi.org/10.5281/zenodo.25466793)
+- Publisher: Zenodo
+- Author-owned artifacts: CC BY 4.0
+
+Use the version-specific DOI when citing the experimental reference artifacts. Third-party materials retain their respective licenses. See LICENSING.md.
