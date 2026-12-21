@@ -29,6 +29,7 @@ references:
         orcid: "https://orcid.org/0000-0001-5651-6290"
     version: "1.0.0"
     year: 2026
-    publisher: "Zenodo"
+    publisher:
+      name: "Zenodo"
     doi: "10.5281/zenodo.25466794"
     url: "https://doi.org/10.5281/zenodo.25466794"
